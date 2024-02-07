@@ -10,10 +10,12 @@
  Clone the tilty-bot repo: [Tilty-bot repo](https://github.com/imandel/tiltybot).  
  下記の手順で、[Tiltybotのリポジトリ](https://github.com/imandel/tiltybot)をクローンする。
 > 1. クローン先(任意)の場所で右クリックからGit Bashを立ち上げる. 
-> ![Git Bash Here](https://www.google.com/url?sa=i&url=https%3A%2F%2Fblog.charonworks.com%2F2019%2F10%2Fgit-bash-git-bash-here.html&psig=AOvVaw2gXNnYKJ5CYVXFxwe16xgS&ust=1707409056083000&source=images&cd=vfe&opi=89978449&ved=0CBMQjRxqFwoTCNDi28vQmYQDFQAAAAAdAAAAABAI)
-> 3. 下記コマンドを入力. 
-> `Git Clone https://github.com/imandel/tiltybot.git`
-> 4. 下記表示が出たら成功
+> ![Git Bash Here](https://github.com/rye-m/tiltybot_workshop/blob/main/img/GitBashHere.png)
+
+> 2. 下記コマンドを入力しクローンを実行する（ctrl+Cが効かない場合は右クリックからメニューを表示して貼り付けを選択） 
+> `git clone https://github.com/imandel/tiltybot.git`
+> ![Git clone](https://github.com/rye-m/tiltybot_workshop/blob/main/img/GitClone.png)
+
 
 
 ### 3. Install PlatformIO on Visual Studio Code
