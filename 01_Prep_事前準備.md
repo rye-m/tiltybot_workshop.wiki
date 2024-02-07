@@ -1,22 +1,19 @@
 # Prep（事前準備）：
 
 ### 1. Install Visual Studio Code and Git.  
-- [Visual Studio Code](https://code.visualstudio.com/)
-- [Git](https://git-scm.com/download/win)  
+ Visual Studio Code, Git をPCにインストールする。公式ウェブサイトに載っているマニュアルに沿って行う。インストールの際に設定条件が選べるが全てデフォルトのままで行う。
+> - [Visual Studio Code](https://code.visualstudio.com/)
+> - [Git](https://git-scm.com/download/win)   
 
-Follow quick setting up from the website.  
-
-Visual Studio Code, Git をPCにインストールする。公式ウェブサイトに載っているマニュアルに沿って行う。インストールの際に設定条件が選べるが全てデフォルトのままで行う。
 
 ### 2. Clone the tilty-bot GitHub repository
-Clone the tilty-bot repo: [Tilty-bot repo](https://github.com/imandel/tiltybot)   
-`[Code] -> Download ZIP`  
-[GitHubレポジトリ](https://github.com/imandel/tiltybot)から、下記の手順で、Tiltybotのリポジトリをクローンする。
-1. クローン先(任意)の場所で右クリックからGit Bashを立ち上げる. 
-![Git Bash Here](https://www.google.com/url?sa=i&url=https%3A%2F%2Fblog.charonworks.com%2F2019%2F10%2Fgit-bash-git-bash-here.html&psig=AOvVaw2gXNnYKJ5CYVXFxwe16xgS&ust=1707409056083000&source=images&cd=vfe&opi=89978449&ved=0CBMQjRxqFwoTCNDi28vQmYQDFQAAAAAdAAAAABAI)
-3. 下記コマンドを入力. 
-`Git Clone https://github.com/imandel/tiltybot.git`
-4. 下記表示が出たら成功
+ Clone the tilty-bot repo: [Tilty-bot repo](https://github.com/imandel/tiltybot).  
+ 下記の手順で、[Tiltybotのリポジトリ](https://github.com/imandel/tiltybot)をクローンする。
+> 1. クローン先(任意)の場所で右クリックからGit Bashを立ち上げる. 
+> ![Git Bash Here](https://www.google.com/url?sa=i&url=https%3A%2F%2Fblog.charonworks.com%2F2019%2F10%2Fgit-bash-git-bash-here.html&psig=AOvVaw2gXNnYKJ5CYVXFxwe16xgS&ust=1707409056083000&source=images&cd=vfe&opi=89978449&ved=0CBMQjRxqFwoTCNDi28vQmYQDFQAAAAAdAAAAABAI)
+> 3. 下記コマンドを入力. 
+> `Git Clone https://github.com/imandel/tiltybot.git`
+> 4. 下記表示が出たら成功
 
 
 ### 3. Install PlatformIO on Visual Studio Code
