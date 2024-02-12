@@ -28,7 +28,7 @@ PlatformIOをVisual Studio Code 上でインストールする。
 It might take a while. Need to wait until it finishes on the right bottom. 
 インストール後、蟻マーク![The ant icon](https://github.com/rye-m/tiltybot_workshop/blob/main/img/image5.png) （※2）を押してPlatformIOの初期設定を行う。少し時間がかかるが、右下にFinishと表示されるまで待つ。  
 ※3の状態は初期設定中  
-<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image14.png" width="200">  
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image14.png" width="500">  
 
 3. Hit the “Reload now” from right bottom
 ”Reload now”　と書かれているボタンを押してリロードする。
@@ -46,4 +46,4 @@ The ant icon -> Quick access -> Open -> Select the tilty-bot Repo.
 3. Build the project
 Hit the build button and build it.
 ビルドボタン(一番下の✓マーク)を押し、ビルドを開始する（※５）
-<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image18.png" width="900">
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image15.png" width="900">
