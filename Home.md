@@ -1,7 +1,7 @@
 Welcome to the tiltybot_workshop wiki!
 
 
-- Prep/事前準備 -> [Link](https://github.com/rye-m/tiltybot_workshop/wiki/Prep-%E4%BA%8B%E5%89%8D%E6%BA%96%E5%82%99)
+- Prep/事前準備 -> [Link](https://github.com/rye-m/tiltybot_workshop/wiki/01_Prep_%E4%BA%8B%E5%89%8D%E6%BA%96%E5%82%99)
 - Instruction/当日用手順書 -> [Link](https://github.com/rye-m/tiltybot_workshop/wiki/02_Instruction_%E3%83%99%E3%83%BC%E3%82%B9%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9)
 
 ![](https://github.com/rye-m/tiltybot_workshop/blob/main/img/Workshop_GenAI_illust.jpg)
