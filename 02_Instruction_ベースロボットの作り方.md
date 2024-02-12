@@ -7,12 +7,13 @@ This base-robot has 3 different mode:
 
 In this instruction, we are going to try all modes.
 
-## Drive mode:
 ### 1. Change modes
 Edit `platformio.ini` as the following pictures (you can comment out script by putting ";" to top of the sentence)
 [comment out](https://www.w3schools.io/file/ini-comments-syntax/)
 ；を文頭につけるとでコメントアウトができる（緑で書かれているのがコメントアウトされた部分）
-白地の部分が有効なので、Driveモードにをアンコメントアウト（有効）する。
+白地の部分が有効なので、任意のモードをアンコメントアウト（有効）する。
+For example, the following images shows it`s Drive mode.
+（下記画像はDriveモードが有効化されていることを示している）
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive.png" width="300">
 
 ### 2. Upload the code to the device
@@ -64,10 +65,3 @@ Make sure that you are on the same network with the one in this script
  
 ![drove mode video](https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive_mode2.gif)  
 
-## Pan-Tilt mode:
-### 1. Change modes
-Edit `platformio.ini` as the following pictures (you can comment out script by putting ";" to top of the sentence)
-；を文頭につけるとでコメントアウトができる（緑で書かれているのがコメントアウトされた部分）
-白地の部分が有効なので、Driveモードにをアンコメントアウト（有効）する。  
-
-![pantilt mode](https://github.com/rye-m/tiltybot_workshop/blob/main/img/PanTilt_1.gif)
