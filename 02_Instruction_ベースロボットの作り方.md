@@ -13,13 +13,12 @@ Edit `platformio.ini` as the following pictures (you can comment out script by p
 [comment out](https://www.w3schools.io/file/ini-comments-syntax/)
 ；を文頭につけるとでコメントアウトができる（緑で書かれているのがコメントアウトされた部分）
 白地の部分が有効なので、Driveモードにをアンコメントアウト（有効）する。
-https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive.png
-![drive mode](https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive.png)
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive.png" width="300">
 
 ### 2. Upload the code to the device
 1. Upload platformio data to the devise by hitting the upload button (allow at the bottom "->")
 下記の右矢印のボタン（※６）を押し、編集したファイルをデバイスに書き込む（アップロードする)
-![upload](https://github.com/rye-m/tiltybot_workshop/blob/main/img/image3.png)  
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image3.png" width="300">
 
 下記のように表示されれば書き込み完了
 ![upload](https://github.com/rye-m/tiltybot_workshop/blob/main/img/image7.png)  
