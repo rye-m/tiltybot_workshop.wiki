@@ -18,7 +18,7 @@
 
 
 ### 3. Install PlatformIO on Visual Studio Code
-1. Search PlatformIO on VSCode and then install it.    
+> 1. Search PlatformIO on VSCode and then install it.    
 `View -> Extension -> PlatformIO`  
 PlatformIOをVisual Studio Code 上でインストールする。
 「View（※1）」→「Extension」→　PlatformIO　で検索し、インストールする。  
