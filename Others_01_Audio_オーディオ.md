@@ -6,9 +6,9 @@ In this instruction, we are going to learn how to ---.
 ### 1. Connect to a bluetooth speaker
 > 1. Turn on a bluetooth speaker by pressing the power button.
 >  Bluetoothスピーカーの電源を入れる。  
-> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/7758.PNG" width="300"> 
+> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7758.PNG" width="300"> 
 > 2. Connect your phone to a bluetooth speaker.  
->  Bluetoothスピーカにスマホを接続する. (MEMO: add a link for the instruction of the speaker)
+>  Bluetoothスピーカにスマホを接続する. (MEMO: add a link for the instruction of the speaker). 
 > <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_8803.PNG" width="300"> 
 
 
