@@ -16,10 +16,10 @@ For example, the following images shows it`s Drive mode.
 （下記画像はDriveモードが有効化されていることを示している）
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive.png" width="300">
 
-### 2. Upload the code to the device
+### 2. Upload the code to TinyPICO
 1. Upload platformio data to the devise by hitting the upload button (allow at the bottom "->")
 下記の右矢印のボタン（※６）を押し、編集したファイルをデバイスに書き込む（アップロードする)
-<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image3.png" width="300">
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/BUILD_FILE_SYSTEM.jpg" width="300">
 
 下記のように表示されれば書き込み完了
 ![upload](https://github.com/rye-m/tiltybot_workshop/blob/main/img/image7.png)  
@@ -28,15 +28,17 @@ For example, the following images shows it`s Drive mode.
 ### 2. Build Filesystem image
 Ant icon -> Platform -> Built Filesystem Image
 Filesystem imageをビルドする。「蟻アイコン（※２大きいほう）」→　「Platform」→「Build Filesystem Image」
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive.png" width="300">
 
 下記のように表示されれば書き込み完了。
 ![upload](https://github.com/rye-m/tiltybot_workshop/blob/main/img/image7.png)  
 
 
 ### 3. Upload Filesystem image
-Ant icon -> Platform -> Built Filesystem Image. 
+Ant icon -> Platform -> Upload Filesystem Image. (NOT OTA!!)
 Filesystem imageをアップロードする。「蟻アイコン（※２大きいほう）」→　「Platform」→「Upload Filesystem Image」
-※必ずVisual Studio Code の右下に下記のMonitor（※７）が開いていないことを確認する。開いていた場合はカーソルをMonitorの文字の上にもっていって、ゴミ箱マークを押して消してからアップロードを行う。![upload](https://github.com/rye-m/tiltybot_workshop/blob/main/img/image9.png)  
+※必ずVisual Studio Code の右下に下記のMonitor（※７）が開いていないことを確認する。開いていた場合はカーソルをMonitorの文字の上にもっていって、ゴミ箱マークを押して消してからアップロードを行う。
+![upload](https://github.com/rye-m/tiltybot_workshop/blob/main/img/image9.png)  
 
 下記のように表示されれば書き込み完了。
 ![upload](https://github.com/rye-m/tiltybot_workshop/blob/main/img/image7.png)  
