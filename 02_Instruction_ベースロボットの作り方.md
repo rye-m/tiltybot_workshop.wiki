@@ -26,7 +26,7 @@ For example, the following images shows it`s Drive mode.
 下記のように表示されれば書き込み完了
 
 ![upload](https://github.com/rye-m/tiltybot_workshop/blob/main/img/image7.png)  
-
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image7.png" width="300">
 
 ### 3. Build Filesystem image
 Ant icon -> Platform -> Built Filesystem Image
