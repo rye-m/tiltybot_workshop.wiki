@@ -29,6 +29,8 @@ For example, the following images shows it`s Drive mode.
 
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/BUILD_FILE_SYSTEM.jpg" width="300">
 
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/Upload.jpg" width="300">
+
 下記のように表示されれば書き込み完了
 
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image7.png" width="300">
