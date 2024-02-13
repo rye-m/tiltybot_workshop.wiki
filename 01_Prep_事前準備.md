@@ -1,8 +1,8 @@
 # Prep（事前準備）：
 
 ### Important things:
-**- If you use mac, your laptop needs to be later that MacOS Sonoma.**
-**- If you use iphone, your phone needs to be later than iOS version 17.3.1**
+**- If you use mac, your laptop needs to be later that MacOS Sonoma.**. 
+**- If you use iphone, your phone needs to be later than iOS version 17.3.1**. 
 
 
 
