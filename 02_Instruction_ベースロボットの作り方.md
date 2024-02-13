@@ -25,7 +25,6 @@ For example, the following images shows it`s Drive mode.
 
 下記のように表示されれば書き込み完了
 
-![upload](https://github.com/rye-m/tiltybot_workshop/blob/main/img/image7.png)  
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image7.png" width="300">
 
 ### 3. Build Filesystem image
@@ -88,7 +87,7 @@ Make sure that you are on the same network with the one in this script
  スマホでリンク先に接続した後、画面のアクティブに☑をいれ、2つのバーを左右にスライドさせることでモーターを操作する.
  
  ![drove mode video](https://github.com/rye-m/tiltybot_workshop/blob/main/img/2motor.png)  
-
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/2motor.png" width="400">
 ##### Pan-Tilt mode:
 > 1. Follow the instruction of 2motors mode in order to initialize the position of the motor. 
 > 2. After connect to the wifi, make sure that both motors are at the position of 0.
