@@ -9,7 +9,7 @@ In this instruction, we are going to try all modes.
 
 ### 1. Change modes
 Edit `platformio.ini` as the following pictures (you can comment out script by putting ";" to top of the sentence)
-[comment out](https://www.w3schools.io/file/ini-comments-syntax/)
+[comment out](https://www.w3schools.io/file/ini-comments-syntax/)　　
 ベースロボットの動きが３種類あるので任意の動きを試してみる。左タブの一番上「Explore」をクリックし、最下にある「platformio.ini」というファイルを開く。２８行目あたりの下記の３つの中から試したいモードの行を有効にし、残り２つをコメントアウトする。
 
 +<2motor.cpp>　、　+<tilty.cpp>　、　+<drive.cpp>
@@ -24,7 +24,7 @@ For example, the following images shows it`s Drive mode.
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/SelectingMode.png" width="300">
 
 ### 2. Upload the code to TinyPICO
- Upload platformio data to the devise by hitting the upload button (allow at the bottom "->")
+ Upload platformio data to the devise by hitting the upload button (allow at the bottom "->")  
 下記の右矢印のボタン（※６）を押し、編集したファイルをデバイスに書き込む（アップロードする)
 
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/BUILD_FILE_SYSTEM.jpg" width="300">　　
@@ -36,7 +36,7 @@ For example, the following images shows it`s Drive mode.
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image7.png" width="300">
 
 ### 3. Build Filesystem image
-Ant icon -> Platform -> Built Filesystem Image
+Ant icon -> Platform -> Built Filesystem Image  
 Filesystem imageをビルドする。「蟻アイコン（※２大きいほう）」→　「Platform」→「Build Filesystem Image」
 
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/SerialMonitor.png" width="300">
@@ -46,8 +46,9 @@ Filesystem imageをビルドする。「蟻アイコン（※２大きいほう�
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image7.png" width="300">
 
 ### 3. Upload Filesystem image
-Ant icon -> Platform -> Upload Filesystem Image. (NOT OTA!!)
-Filesystem imageをアップロードする。「蟻アイコン（※２大きいほう）」→　「Platform」→「Upload Filesystem Image」
+Ant icon -> Platform -> Upload Filesystem Image. (NOT OTA!!)  
+Filesystem imageをアップロードする。  
+「蟻アイコン（※２大きいほう）」→　「Platform」→「Upload Filesystem Image」
 ※必ずVisual Studio Code の右下に下記のMonitor（※７）が開いていないことを確認する。開いていた場合はカーソルをMonitorの文字の上にもっていって、ゴミ箱マークを押して消してからアップロードを行う。
 
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image9.png" width="300">
@@ -59,18 +60,18 @@ Filesystem imageをアップロードする。「蟻アイコン（※２大き�
 
 ### 4. Connect your phone to the device 
 4-1. Open serial monitor and check the IP address  
-(If there is no IP address shown on the serial monitor, you should press the reset button on the device)
+(If there is no IP address shown on the serial monitor, you should press the reset button on the device)  
 下記のコンセントボタン（※８）からシリアルモニターを開き、IPアドレスを確認する。IPアドレスが表示されない場合は、デバイスの表面にある黒いリセットボタンを押してから再度確認する。
   
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image18.png" width="300">
 
-4-2. Connect your phone to the wifi
+4-2. Connect your phone to the wifi  
 
 先ほど設定したWifiが飛んでいることを確認し、そこへスマホを接続する。
 （Celler通信をOFFにしておくと、通信が勝手に切り替わらないのでおすすめ）
 
 4-3. Access the URL shown on the terminal by your phone.  
-Make sure that you are on the same network with the one in this script
+Make sure that you are on the same network with the one in this script  
 
 リンク先に私用のスマホからアクセスする。接続に関する警告が出るが無視して繋げる
 ※プリズマなど、VPNに接続しているとアクセスできないので切断してからアクセスすること。
@@ -85,13 +86,13 @@ Make sure that you are on the same network with the one in this script
 > 2. Attach the wheel to the Dynamixel
 > 3. Build a base with cardboard
 > 4. Attach 2 Dynamixels and a balance ball to the base
-> 5. Drive mode: After connect the page, press activate toggle and play with your robot.  
+> 5. Drive mode: After connect the page, press activate toggle and play with your robot.    
 >  スマホでリンク先に接続した後、画面のアクティブに☑をいれ、中心の円を左右上下に移動させてモーターを操作する.  
 
 > ![drove mode video](https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive_mode2.gif)  
 
 ##### 2motors mode:
- 2motors mode: After connect the page, press activate toggle and play with your robot.  
+ 2motors mode: After connect the page, press activate toggle and play with your robot.    
  スマホでリンク先に接続した後、画面のアクティブに☑をいれ、2つのバーを左右にスライドさせることでモーターを操作する.
  
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/2motor.png" width="400">
