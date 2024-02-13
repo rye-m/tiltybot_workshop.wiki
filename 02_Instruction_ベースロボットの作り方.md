@@ -61,6 +61,7 @@ Make sure that you are on the same network with the one in this script
 リンク先に私用のスマホからアクセスする。接続に関する警告が出るが無視して繋げる
 ※プリズマなど、VPNに接続しているとアクセスできないので切断してからアクセスすること。
 
+![upload](https://github.com/rye-m/tiltybot_workshop/blob/main/img/SettingForPhone.png)  
  
 4-4. 
 ##### Drive mode:
