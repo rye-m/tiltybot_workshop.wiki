@@ -47,7 +47,7 @@ Build the robot like the picture below. Connect the board to your laptop for the
 Ant icon -> Platform -> Built Filesystem Image  
 Filesystem imageをビルドする。「蟻アイコン（※２大きいほう）」→　「Platform」→「Build Filesystem Image」
 
-<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/SerialMonitor.png" width="300">
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/SerialMonitor.png" width="200">
 
 下記のように表示されれば書き込み完了。
 
