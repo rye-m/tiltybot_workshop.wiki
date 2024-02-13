@@ -86,7 +86,6 @@ Make sure that you are on the same network with the one in this script
  2motors mode: After connect the page, press activate toggle and play with your robot.  
  スマホでリンク先に接続した後、画面のアクティブに☑をいれ、2つのバーを左右にスライドさせることでモーターを操作する.
  
- ![drove mode video](https://github.com/rye-m/tiltybot_workshop/blob/main/img/2motor.png)  
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/2motor.png" width="400">
 ##### Pan-Tilt mode:
 > 1. Follow the instruction of 2motors mode in order to initialize the position of the motor. 
