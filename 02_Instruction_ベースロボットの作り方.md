@@ -7,7 +7,8 @@ This base-robot has 3 different mode:
 
 In this instruction, we are going to try all modes.
 
-### 1. Change modes
+### 1. Change settings
+1-1. Change modes
 Edit `platformio.ini` as the following pictures (you can comment out script by putting ";" to top of the sentence). 
 [comment out](https://www.w3schools.io/file/ini-comments-syntax/)   
 ベースロボットの動きが３種類あるので任意の動きを試してみる。左タブの一番上「Explore」をクリックし、最下にある「platformio.ini」というファイルを開く。２８行目あたりの下記の３つの中から試したいモードの行を有効にし、残り２つをコメントアウトする。
@@ -22,6 +23,10 @@ For example, the following images shows it's 2motor mode.
 
 <!--<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive.png" width="300">-->
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/SelectingMode.png" width="300">
+
+1-2: Set Wifi info
+ Edit `network.h` and set up wifi ssid and password (ssid need to be unique, so we recommand to use your name).  
+ <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/networkh.png" width="500"> 
 
 
 ### 2. Build the robot
@@ -93,7 +98,7 @@ Visual Studio Code のTerminalに表示されているリンク先に私用の�
 >  スマホでリンク先に接続した後、画面のアクティブに☑をいれ、中心の円を左右上下に移動させてモーターを操作する.  
 
 > ![drive mode video](https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive_mode2.gif)  
-<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive_mode2.gif" width="300">  
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive_mode2.gif" width="500">  
 
 ##### 2motors mode:
  2motors mode: After connect the page, press activate toggle and play with your robot.    
@@ -111,6 +116,4 @@ Visual Studio Code のTerminalに表示されているリンク先に私用の�
 >> 3-3. Attach the 3D bracket to a 2nd motor.
 > 4. Make sure the position is same as before. Connect to the wifi and see if ther wheels' position is 0.
 
-
-
- ![drove mode video](https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive_mode2.gif)  
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/PanTilt_1.gif" width="500"> 
