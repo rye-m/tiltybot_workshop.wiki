@@ -47,3 +47,11 @@ The ant icon -> Quick access -> Open -> Select the tilty-bot Repo.
 Hit the build button and build it.
 ビルドボタン(一番下の✓マーク)を押し、ビルドを開始する（※５）
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image15.png" width="900">
+
+
+----
+Done prep.
+
+
+This is the next step -> [Instruction](https://github.com/rye-m/tiltybot_workshop/wiki/02_Instruction_%E3%83%99%E3%83%BC%E3%82%B9%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9)
+We are going to do this on 2/23.
