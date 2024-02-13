@@ -17,7 +17,7 @@ For example, the following images shows it`s Drive mode.
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive.png" width="300">
 
 ### 2. Upload the code to TinyPICO
-1. Upload platformio data to the devise by hitting the upload button (allow at the bottom "->")
+ Upload platformio data to the devise by hitting the upload button (allow at the bottom "->")
 下記の右矢印のボタン（※６）を押し、編集したファイルをデバイスに書き込む（アップロードする)
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/BUILD_FILE_SYSTEM.jpg" width="300">
 
@@ -25,7 +25,7 @@ For example, the following images shows it`s Drive mode.
 ![upload](https://github.com/rye-m/tiltybot_workshop/blob/main/img/image7.png)  
 
 
-### 2. Build Filesystem image
+### 3. Build Filesystem image
 Ant icon -> Platform -> Built Filesystem Image
 Filesystem imageをビルドする。「蟻アイコン（※２大きいほう）」→　「Platform」→「Build Filesystem Image」
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive.png" width="300">
@@ -44,26 +44,50 @@ Filesystem imageをアップロードする。「蟻アイコン（※２大き�
 ![upload](https://github.com/rye-m/tiltybot_workshop/blob/main/img/image7.png)  
 
 
-### 3. Connect your phone to the device 
-1. Open serial monitor and check the IP address  
+### 4. Connect your phone to the device 
+4-1. Open serial monitor and check the IP address  
 (If there is no IP address shown on the serial monitor, you should press the reset button on the device)
 下記のコンセントボタン（※８）からシリアルモニターを開き、IPアドレスを確認する。IPアドレスが表示されない場合は、デバイスの表面にある黒いリセットボタンを押してから再度確認する。
 ![upload](https://github.com/rye-m/tiltybot_workshop/blob/main/img/image18.png)  
 
-2. Connect your phone to the wifi
+4-2. Connect your phone to the wifi
 
 先ほど設定したWifiが飛んでいることを確認し、そこへスマホを接続する。
 （Celler通信をOFFにしておくと、通信が勝手に切り替わらないのでおすすめ）
 
-3. Access the URL shown on the terminal by your phone.  
+4-3. Access the URL shown on the terminal by your phone.  
 Make sure that you are on the same network with the one in this script
 
 リンク先に私用のスマホからアクセスする。接続に関する警告が出るが無視して繋げる
 ※プリズマなど、VPNに接続しているとアクセスできないので切断してからアクセスすること。
 
  
-4. After connect the page, press activate toggle and play with your robot.  
-スマホでリンク先に接続した後、画面のアクティブに☑をいれ、中心の円を左右上下に移動させてモーターを操作する. 
- 
-![drove mode video](https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive_mode2.gif)  
+4-4. 
+##### Drive mode:
+> 1. Attach the white parts to a wheel
+> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7785.jpg" width="200">
 
+> 2. Attach the wheel to the Dynamixel
+> 3. Build a base with cardboard
+> 4. Attach 2 Dynamixels and a balance ball to the base
+> 5. Drive mode: After connect the page, press activate toggle and play with your robot.  
+>  スマホでリンク先に接続した後、画面のアクティブに☑をいれ、中心の円を左右上下に移動させてモーターを操作する.  
+> ![drove mode video](https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive_mode2.gif)  
+
+##### 2motors mode:
+ 2motors mode: After connect the page, press activate toggle and play with your robot.  
+ スマホでリンク先に接続した後、画面のアクティブに☑をいれ、2つのバーを左右にスライドさせることでモーターを操作する. 
+ ![drove mode video](https://github.com/rye-m/tiltybot_workshop/blob/main/img/2motor.png)  
+
+##### Pan-Tilt mode:
+> 1. Follow the instruction of 2motors mode in order to initialize the position of the motor. 
+> 2. After connect to the wifi, make sure that both motors are at the position of 0.
+> 3. Unplug all cable from Dynamixels and start putting together as follows
+>> 3-1. Attach the 3D bracket to a motor whose ID is 1. **Make sure the wheel is in the same position!! Please don't rotate them!!**
+>> 3-2. Attach the circle part to a motor whose ID is 2. 
+>> 3-3. Attach the 3D bracket to a 2nd motor.
+> 4. Make sure the position is same as before. Connect to the wifi and see if ther wheels' position is 0.
+
+
+
+ ![drove mode video](https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive_mode2.gif)  
