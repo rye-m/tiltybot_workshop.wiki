@@ -24,6 +24,8 @@ For example, the following images shows it`s Drive mode.
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/SelectingMode.png" width="300">
 
 ### 2. Build the robot
+Build the robot like the picture below. Connect the board to your laptop for the next step.
+
 ＠Kyon　どういう風に接続するか画像貼っておいてもらえませんか？
 <!--<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/SelectingMode.png" width="300">-->
 　写真のようにロボットのコア部分を組み立て、USB　A－Cケーブルを使ってPCと接続する。
