@@ -10,7 +10,7 @@ In this instruction, we are going to try all modes.
 ### 1. Change modes
 Edit `platformio.ini` as the following pictures (you can comment out script by putting ";" to top of the sentence)
 [comment out](https://www.w3schools.io/file/ini-comments-syntax/)
-ベースロボットの動きが３種類あるので任意の動きを試してみる。左タブの一番上「Explore」をクリックし、最下にある「platformio.ini」というファイルを開く。２８行目あたりの下記の３つの中から試したいモードを有効にし、他２つをコメントアウトする。
+ベースロボットの動きが３種類あるので任意の動きを試してみる。左タブの一番上「Explore」をクリックし、最下にある「platformio.ini」というファイルを開く。２８行目あたりの下記の３つの中から試したいモードの行を有効にし、残り２つをコメントアウトする。
 
 +<2motor.cpp>　、　+<tilty.cpp>　、　+<drive.cpp>
 
