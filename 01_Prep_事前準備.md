@@ -1,5 +1,11 @@
 # Prep（事前準備）：
 
+### Important things:
+**- If you use mac, your laptop needs to be later that MacOS Sonoma.**
+**- If you use iphone, your phone needs to be later than iOS version 17.3.1**
+
+
+
 ### 1. Install Visual Studio Code and Git.  
  Visual Studio Code, Git をPCにインストールする。公式ウェブサイトに載っているマニュアルに沿って行う。インストールの際に設定条件が選べるが全てデフォルトのままで行う。
 > - [Visual Studio Code](https://code.visualstudio.com/)
