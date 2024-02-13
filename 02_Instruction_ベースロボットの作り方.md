@@ -26,22 +26,16 @@ For example, the following images shows it's 2motor mode.
 
 ### 2. Build the robot
 Build the robot like the picture below. Connect the board to your laptop for the next step.  
-
-＠Kyon　どういう風に接続するか画像貼っておいてもらえませんか？
-<!--<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/SelectingMode.png" width="300">-->
-　写真のようにロボットのコア部分を組み立て、USB　A－Cケーブルを使ってPCと接続する。
+写真のようにロボットのコア部分を組み立て、USB　A－Cケーブルを使ってPCと接続する。  
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7787.JPG" width="500"> 
 
 
 ### 3. Upload the code to TinyPICO
- Upload platformio data to the devise by hitting the upload button (allow at the bottom "->")  
+ Upload platformIO data to the devise by hitting the upload button (allow at the bottom "->")  
 下記の右矢印のボタン（※６）を押し、編集したファイルをデバイスに書き込む（アップロードする)
-
-<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/BUILD_FILE_SYSTEM.jpg" width="300">　　
-
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/Upload.png" width="300">
 
 下記のように表示されれば書き込み完了
-
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image7.png" width="300">
 
 ### 4. Build Filesystem image
@@ -98,7 +92,8 @@ Visual Studio Code のTerminalに表示されているリンク先に私用の�
 > 5. Drive mode: After connect the page, press activate toggle and play with your robot.    
 >  スマホでリンク先に接続した後、画面のアクティブに☑をいれ、中心の円を左右上下に移動させてモーターを操作する.  
 
-> ![drove mode video](https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive_mode2.gif)  
+> ![drive mode video](https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive_mode2.gif)  
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive_mode2.gif" width="300">  
 
 ##### 2motors mode:
  2motors mode: After connect the page, press activate toggle and play with your robot.    
