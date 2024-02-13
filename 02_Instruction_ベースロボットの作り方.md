@@ -31,7 +31,7 @@ Build the robot like the picture below. Connect the board to your laptop for the
 　写真のようにロボットのコア部分を組み立て、USB　A－Cケーブルを使ってPCと接続する。
 
 
-### 2. Upload the code to TinyPICO
+### 3. Upload the code to TinyPICO
  Upload platformio data to the devise by hitting the upload button (allow at the bottom "->")  
 下記の右矢印のボタン（※６）を押し、編集したファイルをデバイスに書き込む（アップロードする)
 
@@ -43,7 +43,7 @@ Build the robot like the picture below. Connect the board to your laptop for the
 
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image7.png" width="300">
 
-### 3. Build Filesystem image
+### 4. Build Filesystem image
 Ant icon -> Platform -> Built Filesystem Image  
 Filesystem imageをビルドする。「蟻アイコン（※２大きいほう）」→　「Platform」→「Build Filesystem Image」
 
@@ -53,7 +53,7 @@ Filesystem imageをビルドする。「蟻アイコン（※２大きいほう�
 
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image7.png" width="300">
 
-### 3. Upload Filesystem image
+### 5. Upload Filesystem image
 Ant icon -> Platform -> Upload Filesystem Image. (NOT OTA!!)  
 Filesystem imageをアップロードする。  
 「蟻アイコン（※２大きいほう）」→　「Platform」→「Upload Filesystem Image」  
@@ -66,19 +66,19 @@ Filesystem imageをアップロードする。
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image7.png" width="300">
 
 
-### 4. Connect your phone to the device 
+### 6. Connect your phone to the device 
 4-1. Open serial monitor and check the IP address  
 (If there is no IP address shown on the serial monitor, you should press the reset button on the device)  
 下記のコンセントボタン（※８）からシリアルモニターを開き、IPアドレスを確認する。IPアドレスが表示されない場合は、デバイス（ロボット）の表面にある黒いリセットボタンを押してから再度確認する。
   
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image18.png" width="300">
 
-4-2. Connect your phone to the wifi  
+6-2. Connect your phone to the wifi  
 
 スマホの設定画面で先ほど自分で設定したWifiが飛んでいることを確認し、そのWifiに自分で設定したパスワードを入力してスマホを接続する。
 （Celler通信をOFFにしておくと、通信が勝手に切り替わらないのでおすすめ）
 
-4-3. Access the URL shown on the terminal by your phone.  
+6-3. Access the URL shown on the terminal by your phone.  
 Make sure that you are on the same network with the one in this script  
 
 Visual Studio Code のTerminalに表示されているリンク先に私用のスマホからアクセスする。接続する際に下記のような警告が出るが無視して繋げる。  
@@ -86,7 +86,7 @@ Visual Studio Code のTerminalに表示されているリンク先に私用の�
 
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/SettingForPhone.png" width="400">
  
-4-4. 
+6-4. 
 ##### Drive mode:
 > 1. Attach the white parts to a wheel
 > <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7785.jpg" width="200">
