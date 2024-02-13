@@ -8,23 +8,24 @@ This base-robot has 3 different mode:
 In this instruction, we are going to try all modes.
 
 ### 1. Change modes
-Edit `platformio.ini` as the following pictures (you can comment out script by putting ";" to top of the sentence)
-[comment out](https://www.w3schools.io/file/ini-comments-syntax/)　　
+Edit `platformio.ini` as the following pictures (you can comment out script by putting ";" to top of the sentence). 
+[comment out](https://www.w3schools.io/file/ini-comments-syntax/)   
 ベースロボットの動きが３種類あるので任意の動きを試してみる。左タブの一番上「Explore」をクリックし、最下にある「platformio.ini」というファイルを開く。２８行目あたりの下記の３つの中から試したいモードの行を有効にし、残り２つをコメントアウトする。
 
 +<2motor.cpp>　、　+<tilty.cpp>　、　+<drive.cpp>
 
 「；」を文頭につけるとでコメントアウトができる（緑で書かれているのがコメントアウトされた部分）
-白地の部分が有効なので、任意のモードをアンコメントアウト（有効）する。
-For example, the following images shows it`s Drive mode.
-（下記画像はDriveモードが有効化されていることを示している）　　　　
+白地の部分が有効なので、任意のモードをアンコメントアウト（有効）する。  
+
+For example, the following images shows it's 2motor mode.
+（下記画像は2motorモードが有効化されていることを示している）　　　　
 
 <!--<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive.png" width="300">-->
-
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/SelectingMode.png" width="300">
 
+
 ### 2. Build the robot
-Build the robot like the picture below. Connect the board to your laptop for the next step.
+Build the robot like the picture below. Connect the board to your laptop for the next step.  
 
 ＠Kyon　どういう風に接続するか画像貼っておいてもらえませんか？
 <!--<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/SelectingMode.png" width="300">-->
