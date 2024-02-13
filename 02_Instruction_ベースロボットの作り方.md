@@ -110,7 +110,7 @@ Visual Studio Code のTerminalに表示されているリンク先に私用の�
 ##### Pan-Tilt mode:
 > 1. Follow the instruction of 2motors mode in order to initialize the position of the motor. 
 > 2. After connect to the wifi, make sure that both motors are at the position of 0. The motors should be in this position, in order to move tilty bot correctly.   
-> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7776.JPG" width="400">   
+> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7789.JPG" width="400">   
 
 > 3. Unplug all cable from Dynamixels and start putting together as follows. 
 >> 3-1. Attach the 3D bracket to a motor whose ID is 1. **Make sure the wheel is in the same position!! Please don't rotate them!!**. 
