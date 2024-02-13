@@ -27,12 +27,7 @@ For example, the following images shows it`s Drive mode.
  Upload platformio data to the devise by hitting the upload button (allow at the bottom "->")
 下記の右矢印のボタン（※６）を押し、編集したファイルをデバイスに書き込む（アップロードする)
 
-<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/BUILD_FILE_SYSTEM.jpg" width="300">
-
-
-
-
-
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/BUILD_FILE_SYSTEM.jpg" width="300">　　
 
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/Upload.png" width="300">
 
