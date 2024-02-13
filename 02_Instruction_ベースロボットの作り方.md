@@ -103,7 +103,7 @@ Visual Studio Code のTerminalに表示されているリンク先に私用の�
  2motors mode: After connect the page, press activate toggle and play with your robot.    
  スマホでリンク先に接続した後、画面のアクティブに☑をいれ、2つのバーを左右にスライドさせることでモーターを操作する.
  
-<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/2motor.png" width="400">
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/2motor.png" width="400">  
 ##### Pan-Tilt mode:
 > 1. Follow the instruction of 2motors mode in order to initialize the position of the motor. 
 > 2. After connect to the wifi, make sure that both motors are at the position of 0.
