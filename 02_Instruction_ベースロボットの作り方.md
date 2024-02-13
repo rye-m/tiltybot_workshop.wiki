@@ -115,7 +115,10 @@ Visual Studio Code のTerminalに表示されているリンク先に私用の�
 > 3. Unplug all cable from Dynamixels and start putting together as follows. 
 >> 3-1. Attach the 3D bracket to a motor whose ID is 1. **Make sure the wheel is in the same position!! Please don't rotate them!!**. 
 >> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/3D.webp" width="400">   
->> 3-2. Attach the circle part to a motor whose ID is 2.   
+>> 3-2. Attach the circle part to a motor whose ID is 2.  
+>> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7774.JPG" width="300"> 
+>> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7775.JPG" width="150"> 
+ 
 >> 3-3. Attach the 3D bracket to a 2nd motor.  
 >> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/SmallB.webp" width="400">  
 > 4. Make sure the position is same as before. Connect to the wifi and see if their wheels' position is 0.
