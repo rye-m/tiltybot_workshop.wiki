@@ -14,6 +14,7 @@ Edit `platformio.ini` as the following pictures (you can comment out script by p
 白地の部分が有効なので、任意のモードをアンコメントアウト（有効）する。
 For example, the following images shows it`s Drive mode.
 （下記画像はDriveモードが有効化されていることを示している）　　　　
+
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive.png" width="300">
 
 ### 2. Upload the code to TinyPICO
