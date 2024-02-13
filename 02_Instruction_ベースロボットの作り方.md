@@ -15,8 +15,8 @@ Edit `platformio.ini` as the following pictures (you can comment out script by p
 For example, the following images shows it`s Drive mode.
 （下記画像はDriveモードが有効化されていることを示している）　　　　
 
-<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive.png" width="300">
-
+<!--<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive.png" width="300">-->
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/SelectingMode.png" width="300">
 ### 2. Upload the code to TinyPICO
  Upload platformio data to the devise by hitting the upload button (allow at the bottom "->")
 下記の右矢印のボタン（※６）を押し、編集したファイルをデバイスに書き込む（アップロードする)
@@ -31,7 +31,7 @@ For example, the following images shows it`s Drive mode.
 Ant icon -> Platform -> Built Filesystem Image
 Filesystem imageをビルドする。「蟻アイコン（※２大きいほう）」→　「Platform」→「Build Filesystem Image」
 
-<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive.png" width="300">
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/SerialMonitor.png" width="300">
 
 下記のように表示されれば書き込み完了。
 
