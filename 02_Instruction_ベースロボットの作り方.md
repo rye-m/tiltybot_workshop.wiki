@@ -9,8 +9,8 @@ In this instruction, you need to upload the app you build beforehand to TinyPICO
 After that, you can build a base-robot using the kits.
 
 ## Before you start...  
-- Make sure if you use iOS 17.3 or later (If you will use iPhone)  
-- Make sure if you use MacOS Sonoma or later (If you will use Mac)  
+- Make sure that you are using iOS 17.3 or later (If you will use iPhone)  
+- Make sure that you are using MacOS Sonoma or later (If you will use Mac)  
 - Be aware that you can't use "company-phone" for this workshop  
 
 
