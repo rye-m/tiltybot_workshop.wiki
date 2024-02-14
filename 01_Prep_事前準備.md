@@ -1,9 +1,9 @@
 # Prep（事前準備）：
 
 ### IMPORTANT NORTICE:
-**- If you use mac, your laptop needs to be later that MacOS Sonoma.**  
-**- If you use iphone, your phone needs to be later than iOS version 17.3.1**  
-**- iPhont provided by the company doesn't work on this workshop. Please bring your personal phone to the workshop.**   
+**- If you use a mac for this workshop, MacOS version needs to be MacOS Sonoma or later.**  
+**- If you are planing to use an iphone for this workshop, iOS version needs to be 17.3.1 or later**  
+**- An iPhone provided by the company doesn't work on this workshop. Please bring your personal phone to the workshop.**   
 
 
 ### 1. Install Visual Studio Code and Git.  
