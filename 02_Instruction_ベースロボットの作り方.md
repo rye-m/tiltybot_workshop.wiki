@@ -111,7 +111,7 @@ PLEASE MAKE SURE THAT BOTH MOTORS' POSITION SHOULD BE 0 BEFORE YOU UNPLUG THEM!!
 ### 7. Audio
 In addition to movement, we would like our robot to make sounds. In this section, you will learn how to use Audio feature of this app. 
 
-### 1. Connect to a bluetooth speaker
+**1. Connect to a bluetooth speaker**
 > 1-1. Turn on a bluetooth speaker by pressing the power button.
 >  Bluetoothスピーカーの電源を入れる。  
 > <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7758.png" width="300">   
@@ -121,7 +121,7 @@ In addition to movement, we would like our robot to make sounds. In this section
 > <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_8803.PNG" width="300"> 
 
 
-### 2. How to use Audio function for Tiny PICO
+**2. How to use Audio function for Tiny PICO**. 
 > 2-1. Connect your phone to the router with your wifi network.
 > In the browser, connect to `https://{IP address}/index.html`. If requested, allow the website access to the microphone.  
 > スマホのブラウザで`https://{IP address}/audio.html`に接続を行う。もし、マイクへのアクセス許可を求められた場合は、アクセスを許可する.   
