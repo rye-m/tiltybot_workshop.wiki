@@ -3,7 +3,7 @@ In the afternoon session we will encourage you to try building your own robot. F
 
 | Driving Robot | Dashboard Robot |
 |---------------|----------------|
-| <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive_mode2.gif" width="500"> |  <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/PanTilt_1.gif" width="500"> |
+| <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive_mode2.gif" width="300"> |  <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/PanTilt_1.gif" width="300"> |
 
 
 
