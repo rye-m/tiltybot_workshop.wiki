@@ -16,7 +16,7 @@ After that, you can build a base-robot using the kits.
 
 ## Software Instructions
 ### 1. Change settings
- 
+
 `platformio.ini` is a configuration file for microcontroller projects. You can use it to select what code is uploaded to the TinyPico. You can select which mode by editing this file.
 Edit `platformio.ini` as the following pictures (you can comment out script by putting ";" to top of the line). 
 [comment out](https://www.w3schools.io/file/ini-comments-syntax/)   
@@ -27,11 +27,16 @@ Edit `platformio.ini` as the following pictures (you can comment out script by p
 「；」を文頭につけるとでコメントアウトができる（緑で書かれているのがコメントアウトされた部分）
 白地の部分が有効なので、任意のモードをアンコメントアウト（有効）する。  
 
-For example, the following images shows it's 2motor mode.
-（下記画像は2motorモードが有効化されていることを示している）<br>
+For example, the following images show it's 2motor mode.
+（下記画像は2motorモードが有効化されていることを示している）　　　　
+
+<!--<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive.png" width="300">-->
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/SelectingMode.png" width="300">
 
+For the rest of this section we will keep the robot in 2motor mode. When you decide which kind of robot to build you can change the mode in this step.
+
 ### 2: Set Wifi info
+
 Your robot will host a local web server and a wifi network (*without internet*). You can then join this network on your phone and go to a web page to control the robot. There are many groups and we want to make sure each robot has its own network.
  Edit `network.h` and set up wifi ssid (ssid need to be unique, so we recommend you use your name).  
  <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/networkh.png" width="500"> 
@@ -57,6 +62,7 @@ Filesystem imageをビルドする。「蟻アイコン（※２大きいほう�
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image7.png" width="300">
 
 ### 5. Upload Filesystem image
+
 Then we upload it to flash memory:  
 Ant icon -> Platform -> Upload Filesystem Image. (NOT OTA!!)  
 Filesystem imageをアップロードする。  
@@ -80,6 +86,7 @@ Filesystem imageをアップロードする。
 <br>
 
 6-2. Connect your phone to the wifi  
+
 スマホの設定画面で先ほど自分で設定したWifiが飛んでいることを確認し、そのWifiに自分で設定したパスワードを入力してスマホを接続する。
 （Celler通信をOFFにしておくと、通信が勝手に切り替わらないのでおすすめ）
 
@@ -92,63 +99,52 @@ Visual Studio Code のTerminalに表示されているリンク先に私用の�
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/SettingForPhone.png" width="400">
  
 6-4. Check if there is connection between your phone and the TinyPICO.
-If you succedd to connect your phone to Tiny PICO, you will see the controll panel shown below. Hit the "Activate" button, and move the circle on the slide bar. If there are numbers shown in the sereal monitor, you can successfly connected.  
+If you successfully to connect your phone to Tiny PICO, you will see the control panel shown below. Hit the "Activate" button, and move the circle on the slide bar. If there are numbers shown in the serial monitor, you are connected.  
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7806.PNG" width="150"> 
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/connectionestablished.png" width="250"> 
 
 Enjoy messing around with the motors.  
-PLEASE MAKE SURE THAT BOTH MOTORS' POSITION SHOULD BE 0 BEFORE YOU UNPLUG THEM!! 
+PLEASE MAKE SURE THAT BOTH MOTORS' POSITION SHOULD BE 0 BEFORE YOU UNPLUG THEM!! You don't have to do this every time, but it will be helpful for later.
 <br>
 <br>
 
-## Audio set up Instructions
-In this section, you will learn how to use Audio feature of this app.  
-Please follow the instruction  in: 
-[01_Audio_オーディオ](https://github.com/rye-m/tiltybot_workshop/wiki/Others_01_Audio_%E3%82%AA%E3%83%BC%E3%83%87%E3%82%A3%E3%82%AA)   
+### 7. Audio
+In addition to movement, we would like our robot to make sounds. In this section, you will learn how to use Audio feature of this app. 
+
+### 1. Connect to a bluetooth speaker
+> 1-1. Turn on a bluetooth speaker by pressing the power button.
+>  Bluetoothスピーカーの電源を入れる。  
+> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7758.png" width="300">   
+
+> 1-2. Have another member of your group connect their phone to the same wifi network. connect their phone to the bluetooth speaker. 
+>  Bluetoothスピーカにスマホを接続する. (TODO: add a link for the instruction of the speaker).  
+> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_8803.PNG" width="300"> 
+
+
+### 2. How to use Audio function for Tiny PICO
+> 2-1. Connect your phone to the router with your wifi network.
+> In the browser, connect to `https://{IP address}/index.html`. If requested, allow the website access to the microphone.  
+> スマホのブラウザで`https://{IP address}/audio.html`に接続を行う。もし、マイクへのアクセス許可を求められた場合は、アクセスを許可する.   
+> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_8798.PNG" width="300">
+> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_8797.PNG" width="300">  
+
+> 2-2. Start and stop recording  
+> Hit the "record" button and start recording. when it's recording, the number on the screen counts up. In order to finish recording, hit the > "Stop" button.  
+> "record"ボタンを押し録音を開始する。録音中は画面に表示されるタイマーで、録音時間を確認することができる。録音を終了するには、"Stop"ボタンを押す。  
+> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_8799.PNG" width="300">   
+
+> 2-3. Save recording  
+> After you hit the "Stop" button, the pop-up will appears. You need to name the recording, and hit the "OK" button to save the data.  
+> "Stop"ボタンを押した後"\'名前をつけて保存'のポップアップが出るので、任意の名前を入力した後に"OK"ボタンを押す.  
+> img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_8801.PNG" width="300">  
+
+>  2-4. Play recording
+> In order to play sound, hit the play button.  
+> 再生ボタンを押すことで、録音した音の再生. 
+> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_8800.PNG" width="300">  
+
 
 <br>
 
-## Hardware Instructions
-### 1. Build the base robot
-Build the robot like the picture below. Connect the board to your laptop for the next step.  
-写真のようにロボットのコア部分を組み立て、USB　A－Cケーブルを使ってPCと接続する。  
-<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7787.JPG" width="500"> 
 
-
-
-##### Drive mode:
-> 1. Attach the white parts to a wheel
-> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7785.jpg" width="200">
-
-> 2. Attach the wheel to the Dynamixel
-> 3. Build a base with cardboard
-> 4. Attach 2 Dynamixels and a balance ball to the base
-> 5. Drive mode: After connect the page, press activate toggle and play with your robot.    
->  スマホでリンク先に接続した後、画面のアクティブに☑をいれ、中心の円を左右上下に移動させてモーターを操作する.  
- 
-> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive_mode2.gif" width="500">  
-
-##### 2motors mode:
- 2motors mode: After connect the page, press activate toggle and play with your robot.    
- スマホでリンク先に接続した後、画面のアクティブに☑をいれ、2つのバーを左右にスライドさせることでモーターを操作する.
- 
-<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/2motor.png" width="400">  
-
-
-##### Pan-Tilt mode:
-> 1. Follow the instruction of 2motors mode in order to initialize the position of the motor. 
-> 2. After connect to the wifi, make sure that both motors are at the position of 0. The motors should be in this position, in order to move tilty bot correctly.   
-> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7789.jpg" width="400">   
-
-> 3. Unplug all cable from Dynamixels and start putting together as follows. 
->> 3-1. Attach the 3D bracket to a motor whose ID is 1. **Make sure the wheel is in the same position!! Please don't rotate them!!**. 
->> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/3D.webp" width="400">   
->> 3-2. Attach the circle part to a motor whose ID is 2.  
->> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7774.JPG" width="300"> 
->> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7775.JPG" width="150"> 
- 
->> 3-3. Attach the 3D bracket to a 2nd motor.  
->> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/SmallB.webp" width="400">  
-> 4. Make sure the position is same as before. Connect to the wifi and see if their wheels' position is 0.
-
-<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/PanTilt_1.gif" width="500"> 
+### Continue with [Hardware](./03_Hardware.md)
