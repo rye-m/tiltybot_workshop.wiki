@@ -16,7 +16,7 @@ After that, you can build a base-robot using the kits.
 
 ## Software Instructions
 ### 1. Change settings
-1-1. Change modes  
+ 
 `platformio.ini` is a configuration file for microcontroller projects. You can use it to select what code is uploaded to the TinyPico. You can select which mode by editing this file.
 Edit `platformio.ini` as the following pictures (you can comment out script by putting ";" to top of the line). 
 [comment out](https://www.w3schools.io/file/ini-comments-syntax/)   
@@ -28,13 +28,10 @@ Edit `platformio.ini` as the following pictures (you can comment out script by p
 白地の部分が有効なので、任意のモードをアンコメントアウト（有効）する。  
 
 For example, the following images shows it's 2motor mode.
-（下記画像は2motorモードが有効化されていることを示している）　　　　
-
-<!--<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive.png" width="300">-->
+（下記画像は2motorモードが有効化されていることを示している）<br>
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/SelectingMode.png" width="300">
 
-1-2: Set Wifi info
-
+### 2: Set Wifi info
 Your robot will host a local web server and a wifi network (*without internet*). You can then join this network on your phone and go to a web page to control the robot. There are many groups and we want to make sure each robot has its own network.
  Edit `network.h` and set up wifi ssid (ssid need to be unique, so we recommend you use your name).  
  <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/networkh.png" width="500"> 
@@ -60,7 +57,6 @@ Filesystem imageをビルドする。「蟻アイコン（※２大きいほう�
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image7.png" width="300">
 
 ### 5. Upload Filesystem image
-
 Then we upload it to flash memory:  
 Ant icon -> Platform -> Upload Filesystem Image. (NOT OTA!!)  
 Filesystem imageをアップロードする。  
@@ -75,16 +71,15 @@ Filesystem imageをアップロードする。
 
 
 ### 6. Connect your phone to the device 
-4-1. Open serial monitor and check the IP address  
+6-1. Open serial monitor and check the IP address  
 (If there is no IP address shown on the serial monitor, you should press the reset button on the device)  
 下記のコンセントボタン（※８）からシリアルモニターを開き、IPアドレスを確認する。IPアドレスが表示されない場合は、デバイス（ロボット）の表面にある黒いリセットボタンを押してから再度確認する。
   
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image18.png" width="300">
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7790.jpg" width="300">  
-
+<br>
 
 6-2. Connect your phone to the wifi  
-
 スマホの設定画面で先ほど自分で設定したWifiが飛んでいることを確認し、そのWifiに自分で設定したパスワードを入力してスマホを接続する。
 （Celler通信をOFFにしておくと、通信が勝手に切り替わらないのでおすすめ）
 
@@ -97,20 +92,21 @@ Visual Studio Code のTerminalに表示されているリンク先に私用の�
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/SettingForPhone.png" width="400">
  
 6-4. Check if there is connection between your phone and the TinyPICO.
-If you succedd to connect your phone to Tiny PICO, you will see the controll panel shown below. Hit the "Activate" button, and move the circle on the slide bar. If there are numbers shown in the sereal monitor, you can successfly connected.
+If you succedd to connect your phone to Tiny PICO, you will see the controll panel shown below. Hit the "Activate" button, and move the circle on the slide bar. If there are numbers shown in the sereal monitor, you can successfly connected.  
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7806.PNG" width="150"> 
-<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/connectionestablished.PNG" width="250"> 
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/connectionestablished.png" width="250"> 
 
 Enjoy messing around with the motors.  
 PLEASE MAKE SURE THAT BOTH MOTORS' POSITION SHOULD BE 0 BEFORE YOU UNPLUG THEM!! 
-
+<br>
+<br>
 
 ## Audio set up Instructions
 In this section, you will learn how to use Audio feature of this app.  
 Please follow the instruction  in: 
 [01_Audio_オーディオ](https://github.com/rye-m/tiltybot_workshop/wiki/Others_01_Audio_%E3%82%AA%E3%83%BC%E3%83%87%E3%82%A3%E3%82%AA)   
 
-
+<br>
 
 ## Hardware Instructions
 ### 1. Build the base robot
