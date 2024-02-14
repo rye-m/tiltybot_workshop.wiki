@@ -47,6 +47,7 @@ Build the robot like the picture below. Connect the board to your laptop for the
 >
 > 5. Take the "head" and hinge assembly and attach it in the orientation seen below. Note the LED at the top of motor 2 should be facing you. **Make sure the wheel is in the same position!! Please don't rotate them!!**. 
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7789.jpg" width="400">   
+
 > 6. Make sure you upload the tilty mode code to the robot by editing `platformio.ini`. Add a comment (;) in front of `;+<2motor.cpp>` and uncommenting `+<tilty.cpp>`. Upload the new firmware by pressing the small arrow button on the bottom of the screen.
 > 7. Connect your phone to the wifi network with your name. Ignore any notifications that say you don't have internet. Go to the website that is printed in the serial monitor, if you don't see it, try pressing the reset button. The URL will look like `HTTPS://192.168.XX.YY/drive.html` where `XX` and `YY` are numbers.
 > 7. After you connect to the page, press activate toggle and play with your robot.
