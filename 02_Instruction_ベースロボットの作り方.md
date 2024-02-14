@@ -138,14 +138,14 @@ Build the robot like the picture below. Connect the board to your laptop for the
 ##### Pan-Tilt mode:
 > 1. Follow the instruction of 2motors mode in order to initialize the position of the motor. 
 > 2. After connect to the wifi, make sure that both motors are at the position of 0. The motors should be in this position, in order to move tilty bot correctly.   
-> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7789.JPG" width="400">   
+> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7789.jpg" width="400">   
 
 > 3. Unplug all cable from Dynamixels and start putting together as follows. 
 >> 3-1. Attach the 3D bracket to a motor whose ID is 1. **Make sure the wheel is in the same position!! Please don't rotate them!!**. 
 >> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/3D.webp" width="400">   
 >> 3-2. Attach the circle part to a motor whose ID is 2.  
 >> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7774.JPG" width="300"> 
->> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7775.jpg" width="150"> 
+>> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7775.JPG" width="150"> 
  
 >> 3-3. Attach the 3D bracket to a 2nd motor.  
 >> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/SmallB.webp" width="400">  
