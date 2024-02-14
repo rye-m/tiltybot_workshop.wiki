@@ -1,6 +1,6 @@
 # Prep（事前準備）：
 
-### Important:
+### IMPORTANT NORTICE:
 **- If you use mac, your laptop needs to be later that MacOS Sonoma.**  
 **- If you use iphone, your phone needs to be later than iOS version 17.3.1**  
 **- iPhont provided by the company doesn't work on this workshop. Please bring your personal phone to the workshop.**   
