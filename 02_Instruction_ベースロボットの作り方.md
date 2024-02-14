@@ -147,4 +147,4 @@ In addition to movement, we would like our robot to make sounds. In this section
 <br>
 
 
-### Continue with [Hardware](./03_Hardware.md)
+### Continue with [Hardware](https://github.com/rye-m/tiltybot_workshop/wiki/03_Hardware)
