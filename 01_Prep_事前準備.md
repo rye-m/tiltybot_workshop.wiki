@@ -1,9 +1,9 @@
 # Prep（事前準備）：
 
-### Important things:
-**- If you use mac, your laptop needs to be later that MacOS Sonoma.** 
-**- If you use iphone, your phone needs to be later than iOS version 17.3.1**. 
-
+### Important:
+**- If you use mac, your laptop needs to be later that MacOS Sonoma.**  
+**- If you use iphone, your phone needs to be later than iOS version 17.3.1**  
+**- iPhont provided by the company doesn't work on this workshop. Please bring your personal phone to the workshop.**   
 
 
 ### 1. Install Visual Studio Code and Git.  
@@ -58,7 +58,8 @@ Hit the build button and build it.
 
 
 ----
-Done prep.
+Done prep.  
+以上で事前準備は完了です。下記リンクの内容は当日、説明を交えながら説明する予定ですので、事前に進める必要はありません。
 
 This is the next step -> [Instruction](https://github.com/rye-m/tiltybot_workshop/wiki/02_Instruction_%E3%83%99%E3%83%BC%E3%82%B9%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9). 
 We are going to do this on 2/23.
