@@ -125,9 +125,8 @@ Build the robot like the picture below. Connect the board to your laptop for the
 > 4. Attach 2 Dynamixels and a balance ball to the base
 > 5. Drive mode: After connect the page, press activate toggle and play with your robot.    
 >  スマホでリンク先に接続した後、画面のアクティブに☑をいれ、中心の円を左右上下に移動させてモーターを操作する.  
-
-> ![drive mode video](https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive_mode2.gif)  
-<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive_mode2.gif" width="500">  
+ 
+> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive_mode2.gif" width="500">  
 
 ##### 2motors mode:
  2motors mode: After connect the page, press activate toggle and play with your robot.    
@@ -146,7 +145,7 @@ Build the robot like the picture below. Connect the board to your laptop for the
 >> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/3D.webp" width="400">   
 >> 3-2. Attach the circle part to a motor whose ID is 2.  
 >> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7774.JPG" width="300"> 
->> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7775.JPG" width="150"> 
+>> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7775.jpg" width="150"> 
  
 >> 3-3. Attach the 3D bracket to a 2nd motor.  
 >> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/SmallB.webp" width="400">  
