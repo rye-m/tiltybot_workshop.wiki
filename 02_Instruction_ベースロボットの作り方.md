@@ -5,10 +5,18 @@ This base-robot has 3 different mode:
 - tilty mode
 - 2motor mode
 
-In this instruction, we are going to try all modes.
+In this instruction, you need to upload the app you build beforehand to TinyPICO.  
+After that, you can build an base-robot using the kits.
 
+## Before you start...  
+- Make sure if you use iOS 17.3 or later (If you will use iPhone)  
+- Make sure if you use MacOS Sonoma or later (If you will use Mac)  
+- Be aware that you can't use "company-phone" for this workshop  
+
+
+## Software Instructions
 ### 1. Change settings
-1-1. Change modes
+1-1. Change modes  
 Edit `platformio.ini` as the following pictures (you can comment out script by putting ";" to top of the sentence). 
 [comment out](https://www.w3schools.io/file/ini-comments-syntax/)   
 ベースロボットの動きが３種類あるので任意の動きを試してみる。左タブの一番上「Explore」をクリックし、最下にある「platformio.ini」というファイルを開く。２８行目あたりの下記の３つの中から試したいモードの行を有効にし、残り２つをコメントアウトする。
@@ -27,13 +35,6 @@ For example, the following images shows it's 2motor mode.
 1-2: Set Wifi info
  Edit `network.h` and set up wifi ssid and password (ssid need to be unique, so we recommand to use your name).  
  <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/networkh.png" width="500"> 
-
-
-### 2. Build the robot
-Build the robot like the picture below. Connect the board to your laptop for the next step.  
-写真のようにロボットのコア部分を組み立て、USB　A－Cケーブルを使ってPCと接続する。  
-<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7787.JPG" width="500"> 
-
 
 ### 3. Upload the code to TinyPICO
  Upload platformIO data to the devise by hitting the upload button (allow at the bottom "->")  
@@ -80,7 +81,7 @@ Filesystem imageをアップロードする。
 スマホの設定画面で先ほど自分で設定したWifiが飛んでいることを確認し、そのWifiに自分で設定したパスワードを入力してスマホを接続する。
 （Celler通信をOFFにしておくと、通信が勝手に切り替わらないのでおすすめ）
 
-6-3. Access the URL shown on the terminal by your phone.  
+6-3. Access the URL shown on the terminal from your phone.  
 Make sure that you are on the same network with the one in this script  
 
 Visual Studio Code のTerminalに表示されているリンク先に私用のスマホからアクセスする。接続する際に下記のような警告が出るが無視して繋げる。  
@@ -88,7 +89,18 @@ Visual Studio Code のTerminalに表示されているリンク先に私用の�
 
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/SettingForPhone.png" width="400">
  
-6-4. 
+6-4. Check if there is connection between your phone and the TinyPICO
+
+
+
+## Hardware Instructions
+### 1. Build the base robot
+Build the robot like the picture below. Connect the board to your laptop for the next step.  
+写真のようにロボットのコア部分を組み立て、USB　A－Cケーブルを使ってPCと接続する。  
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7787.JPG" width="500"> 
+
+
+
 ##### Drive mode:
 > 1. Attach the white parts to a wheel
 > <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7785.jpg" width="200">
