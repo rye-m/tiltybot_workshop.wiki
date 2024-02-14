@@ -97,11 +97,18 @@ Visual Studio Code のTerminalに表示されているリンク先に私用の�
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/SettingForPhone.png" width="400">
  
 6-4. Check if there is connection between your phone and the TinyPICO.
+If you succedd to connect your phone to Tiny PICO, you will see the controll panel shown below. Hit the "Activate" button, and move the circle on the slide bar. If there are numbers shown in the sereal monitor, you can successfly connected.
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7806.PNG" width="150"> 
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/connectionestablished.PNG" width="250"> 
 
-### TODO
-- move screenshots of control interface here. Have them mess around with the motors and have them move
+Enjoy messing around with the motors.  
+PLEASE MAKE SURE THAT BOTH MOTORS' POSITION SHOULD BE 0 BEFORE YOU UNPLUG THEM!! 
 
-- lets also have them set up the speaker and try out the audio interface.
+
+## Audio set up Instructions
+In this section, you will learn how to use Audio feature of this app.  
+Please follow the instruction  in: 
+[01_Audio_オーディオ](https://github.com/rye-m/tiltybot_workshop/wiki/Others_01_Audio_%E3%82%AA%E3%83%BC%E3%83%87%E3%82%A3%E3%82%AA)   
 
 
 
