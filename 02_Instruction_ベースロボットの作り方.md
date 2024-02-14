@@ -1,12 +1,12 @@
 # Instruction/ベースロボットの作り方
 
-This base-robot has 3 different mode: 
-- drive mode
-- tilty mode
-- 2motor mode
+This base-robot has 3 different control modes: 
+- drive mode: This lets you build a small driving mobile robot
+- tilty mode: This lets you build a simple dashboard robot we designed that can turn and look around
+- 2motor mode: This lets you control each motor's position from 0-360°. It can be helpful for designing your own robot.
 
 In this instruction, you need to upload the app you build beforehand to TinyPICO.  
-After that, you can build an base-robot using the kits.
+After that, you can build a base-robot using the kits.
 
 ## Before you start...  
 - Make sure if you use iOS 17.3 or later (If you will use iPhone)  
@@ -17,7 +17,8 @@ After that, you can build an base-robot using the kits.
 ## Software Instructions
 ### 1. Change settings
 1-1. Change modes  
-Edit `platformio.ini` as the following pictures (you can comment out script by putting ";" to top of the sentence). 
+`platformio.ini` is a configuration file for microcontroller projects. You can use it to select what code is uploaded to the TinyPico. You can select which mode by editing this file.
+Edit `platformio.ini` as the following pictures (you can comment out script by putting ";" to top of the line). 
 [comment out](https://www.w3schools.io/file/ini-comments-syntax/)   
 ベースロボットの動きが３種類あるので任意の動きを試してみる。左タブの一番上「Explore」をクリックし、最下にある「platformio.ini」というファイルを開く。２８行目あたりの下記の３つの中から試したいモードの行を有効にし、残り２つをコメントアウトする。
 
@@ -33,11 +34,14 @@ For example, the following images shows it's 2motor mode.
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/SelectingMode.png" width="300">
 
 1-2: Set Wifi info
- Edit `network.h` and set up wifi ssid and password (ssid need to be unique, so we recommand to use your name).  
+
+Your robot will host a local web server and a wifi network (*without internet*). You can then join this network on your phone and go to a web page to control the robot. There are many groups and we want to make sure each robot has its own network.
+ Edit `network.h` and set up wifi ssid (ssid need to be unique, so we recommend you use your name).  
  <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/networkh.png" width="500"> 
 
-### 3. Upload the code to TinyPICO
- Upload platformIO data to the devise by hitting the upload button (allow at the bottom "->")  
+### 3. Upload the microcontroller code to TinyPICO
+ We need to upload two kinds of code to the microcontroller. First we will upload the firmware which is written in C++. This is what tells the controller to host a wifi network, start a web server, and communicate with the robot and the browser. All of these functions are specified in the `src` directory.
+ Upload firmware data to the device by hitting the upload button (also at the bottom "->")  
 下記の右矢印のボタン（※６）を押し、編集したファイルをデバイスに書き込む（アップロードする)
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/Upload.png" width="300">
 
@@ -45,7 +49,8 @@ For example, the following images shows it's 2motor mode.
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image7.png" width="300">
 
 ### 4. Build Filesystem image
-Ant icon -> Platform -> Built Filesystem Image  
+The second kind of code is the browser client code. This is the HTML, JavaScript, and CSS that runs on the browser on your phone. It is stored in the `data` folder. We need to upload it to the TinyPico in flash memory that is separate from the rest of the firmware. First we need to build it:  
+Ant icon -> Platform -> Build Filesystem Image  
 Filesystem imageをビルドする。「蟻アイコン（※２大きいほう）」→　「Platform」→「Build Filesystem Image」
 
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/SerialMonitor.png" width="200">
@@ -55,6 +60,8 @@ Filesystem imageをビルドする。「蟻アイコン（※２大きいほう�
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image7.png" width="300">
 
 ### 5. Upload Filesystem image
+
+Then we upload it to flash memory:  
 Ant icon -> Platform -> Upload Filesystem Image. (NOT OTA!!)  
 Filesystem imageをアップロードする。  
 「蟻アイコン（※２大きいほう）」→　「Platform」→「Upload Filesystem Image」  
@@ -89,7 +96,12 @@ Visual Studio Code のTerminalに表示されているリンク先に私用の�
 
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/SettingForPhone.png" width="400">
  
-6-4. Check if there is connection between your phone and the TinyPICO
+6-4. Check if there is connection between your phone and the TinyPICO.
+
+### TODO
+- move screenshots of control interface here. Have them mess around with the motors and have them move
+
+- lets also have them set up the speaker and try out the audio interface.
 
 
 
