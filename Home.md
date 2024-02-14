@@ -13,3 +13,4 @@ Welcome to the tiltybot_workshop wiki!
 
 
 ![](https://github.com/rye-m/tiltybot_workshop/blob/main/img/Workshop_GenAI_illust.jpg)
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/Workshop_GenAI_illust.jpg" width="400">
