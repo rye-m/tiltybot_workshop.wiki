@@ -83,12 +83,13 @@ Filesystem imageをアップロードする。
 6-1. Open serial monitor and check the IP address  
 (If there is no IP address shown on the serial monitor, you should press the reset button on the device)  
 下記のコンセントボタン（※８）からシリアルモニターを開き、IPアドレスを確認する。IPアドレスが表示されない場合は、デバイス（ロボット）の表面にある黒いリセットボタンを押してから再度確認する。
-  
-<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image18.png" width="300">     
 
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image18.png" width="200">
 
-<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7790.jpg" width="200">  
-<br>
+リセットボタン
+
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7790.jpg" width="300">
+
 
 6-2. Connect your phone to the wifi  
 
