@@ -14,7 +14,7 @@ After that, you can build a base-robot using the kits.
 - Be aware that you can't use "company-phone" for this workshop  
 ‐ 下記の通り、ロボットのコア部分とPCをUSBケーブルで接続する。  
 
-<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7822.png" width="300">
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7822.jpg" width="300">
 
 ## Software Instructions
 ### 1. Change settings
