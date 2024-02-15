@@ -44,6 +44,7 @@ It might take a while. Need to wait until it finishes on the right bottom.
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image14.png" width="500">  
 
 
+
 > 3-3
 . Hit the “Reload now” from right bottom  
 ”Reload now”　と書かれているボタンを押してリロードする。
