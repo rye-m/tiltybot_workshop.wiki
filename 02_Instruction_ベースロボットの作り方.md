@@ -48,10 +48,10 @@ Your robot will host a local web server and a wifi network (*without internet*).
  We need to upload two kinds of code to the microcontroller. First we will upload the firmware which is written in C++. This is what tells the controller to host a wifi network, start a web server, and communicate with the robot and the browser. All of these functions are specified in the `src` directory.
  Upload firmware data to the device by hitting the upload button (also at the bottom "->")  
 下記の右矢印のボタン（※６）を押し、編集したファイルをデバイスに書き込む（アップロードする)
-<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/Upload.png" width="300">
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/Upload.png" width="300">  
 
-下記のように表示されれば書き込み完了
-<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image7.png" width="300">
+下記のように表示されれば書き込み完了  
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image7.png" width="300">  
 
 ### 4. Build Filesystem image
 The second kind of code is the browser client code. This is the HTML, JavaScript, and CSS that runs on the browser on your phone. It is stored in the `data` folder. We need to upload it to the TinyPico in flash memory that is separate from the rest of the firmware. First we need to build it:  
