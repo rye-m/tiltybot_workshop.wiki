@@ -1,5 +1,5 @@
 # Prep（事前準備）：
-※どこかのステップができない場合は連絡いただければ、より詳しく説明させていただきますが、当日に対面でこちらで代わりに行うこともできるので、できなくても心配せず参加いただければと思います。
+※どこかのステップができない場合は連絡いただければより詳しく説明させていただきますが、当日に対面でこちらで代わりに行うこともできるので、できなくても心配せず参加いただければと思います。
 
 ### IMPORTANT NORTICE（始める前の確認）:
 **- If you use a mac for this workshop, MacOS version needs to be MacOS Sonoma or later.**  
@@ -26,7 +26,8 @@
 > <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/GitBashHere.png" width="600">
 
 > 2-2. 下記コマンドを入力しクローンを実行する（ctrl+Cが効かない場合は右クリックからメニューを表示して貼り付けを選択） 
->  `git clone https://github.com/imandel/tiltybot.git`
+>  
+>  コマンド　：　`git clone https://github.com/imandel/tiltybot.git`
 >  <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/GitClone.png" width="600">
 
 
@@ -48,7 +49,7 @@ It might take a while. Need to wait until it finishes on the right bottom.
 ### 4. Build the project
 1. Open tilty-bot repo.   
 The ant icon -> Quick access -> Open -> Select the tilty-bot Repo. 
-蟻マークを押してPlatformIO を開き、Quick accessから「Open」を押してローカルにクローンしたTiltybotのレポジトリを取り込む。
+蟻マークを押してPlatformIO を開き、Quick accessから「Open」を押して手順２でパソコンのローカル（デスクトップなど）にクローンしたTiltybotのレポジトリを取り込む。
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image12.png" width="600">　　
 
 2. Hit the First icon (Files) and then select Platformio.ini file. 
