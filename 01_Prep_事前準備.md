@@ -1,13 +1,16 @@
 # Prep（事前準備）：
+※どこかのステップができない場合は連絡いただければ、より詳しく説明させていただきますが、当日に対面でこちらで代わりに行うこともできるので、できなくても心配せず参加いただければと思います。
 
-### IMPORTANT NORTICE:
+### IMPORTANT NORTICE（始める前の確認）:
 **- If you use a mac for this workshop, MacOS version needs to be MacOS Sonoma or later.**  
+　　　MacOSを使っている方はOSのバージョンを確認いただき、Sonama以下の場合はSonoma以上に更新をよろしくお願いします。  
 **- If you are planing to use an iphone for this workshop, iOS version needs to be 17.3.1 or later**  
-**- An iPhone provided by the company doesn't work on this workshop. Please bring your personal phone to the workshop.**   
-
+　　　また、ワークショップの中でロボットをコントロールする媒体として私物のスマートフォンを使用いただきます。アイフォンのバージョンが17.3.1以下の場合はそれ以上に更新をよろしくお願いします。今回ワークショップのためということで皆様に私物スマートフォンを使用いただく許可は特別にいただいています。    
+**- An iPhone provided by the company doesn't work on this workshop. Please bring your personal phone to the workshop.**     
+　　　会社携帯はセキュリティソフトウェアのためロボットをコントロールするために使えないので、私物のスマートフォンをもってきていただくようによろしくお願いします。インターネットを経由せずロボットとスマホがコミュニケーションできるように繋げるため、外部への情報の漏洩はありません。　　
 
 ### 1. Install Visual Studio Code and Git.  
- Visual Studio Code, Git をPCにインストールする。公式ウェブサイトに載っているマニュアルに沿って行う。インストールの際に設定条件が選べるが全てデフォルトのままで行う。
+ Visual Studio Code, Git をPCにインストールする。公式ウェブサイトに載っているマニュアルに沿って行う。インストールの際に設定条件が選べるが全てデフォルトのままで行う。　　
 > - [Visual Studio Code](https://code.visualstudio.com/)
 > - [Git](https://git-scm.com/download/win)   
 
@@ -15,7 +18,7 @@
 ### 2. Clone the tilty-bot GitHub repository
  Clone the tilty-bot repo: [Tilty-bot repo](https://github.com/imandel/tiltybot).  
  下記の手順で、[Tiltybotのリポジトリ](https://github.com/imandel/tiltybot)をクローンする。
-> 2-1. クローン先(任意)の場所で右クリックからGit Bashを立ち上げる. 
+> 2-1. 今回ワークショップで使用するリポジトリ（使用するソースコードやファイルなどが入ったファイル）をパソコンのローカルにクローンする。任意で保存したい場所（デスクトップなど）を選び、クローン先の場所で右クリックからGit Bashを立ち上げる。 
 > <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/GitBashHere.png" width="600">
 
 > 2-2. 下記コマンドを入力しクローンを実行する（ctrl+Cが効かない場合は右クリックからメニューを表示して貼り付けを選択） 
