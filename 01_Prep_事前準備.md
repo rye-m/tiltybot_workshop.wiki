@@ -43,7 +43,7 @@ It might take a while. Need to wait until it finishes on the right bottom.
 ※3の状態は初期設定中  
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image14.png" width="500">  
 
-3. Hit the “Reload now” from right bottom
+> 3-2. Hit the “Reload now” from right bottom
 ”Reload now”　と書かれているボタンを押してリロードする。
 
 ### 4. Build the project
