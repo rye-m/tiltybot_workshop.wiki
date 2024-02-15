@@ -11,7 +11,8 @@ After that, you can build a base-robot using the kits.
 ## Before you start...  
 - Make sure that you are using iOS 17.3 or later (If you will use iPhone)  
 - Make sure that you are using MacOS Sonoma or later (If you will use Mac)  
-- Be aware that you can't use "company-phone" for this workshop  
+- Be aware that you can't use "company-phone" for this workshop
+‐ 下記の通り、ロボットのコア部分とPCをUSBケーブルで接続する。  
 
 
 ## Software Instructions
