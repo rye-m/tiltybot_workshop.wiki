@@ -53,9 +53,8 @@ Build the robot like the picture below. Connect the board to your laptop for the
 > 2. After you connect to the page, set both motor positions to 0. The motors need to be in this position to correctly assemble the robot.  
 >     <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7806.PNG" width="150"> 
 >
-> 3. Attach the robot "head" as depicted in the image below. It should be "looking" forward while still in the 0 position. You screw up through the hinge bracket into the small holes on the motor front.
-> @kyon PHOTO 1 here  
->     <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7808.jpg" width="400">    
+> 3. Attach the robot "head" as depicted in the image below. It should be "looking" forward while still in the 0 position. You screw up through the hinge bracket into the small holes on the motor front. 
+>     <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7811.jpg" width="400">    
 >
 > 4. Take motor 2 and attach *just* the idler and idler cap as seen in the diagram below.  
 >     <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/3D.webp" width="400">    
