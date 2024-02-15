@@ -89,9 +89,9 @@ Filesystem imageをアップロードする。
 ↓Reset Butten  （リセットボタン）
 
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7790.jpg" width="300">  
-　　
-　　
-　　
+
+
+
 　　
 6-2. Connect your phone to the wifi  
 
