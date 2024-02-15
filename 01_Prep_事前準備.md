@@ -4,6 +4,7 @@
 ### IMPORTANT NORTICE（始める前の確認）:
 **- If you use a mac for this workshop, MacOS version needs to be MacOS Sonoma or later.**  
 　　　<sub>MacOSを使っている方はOSのバージョンを確認いただき、Sonama以下の場合はSonoma以上に更新をよろしくお願いします。</sub>  　
+
 **- If you are planing to use an iphone for this workshop, iOS version needs to be 17.3.1 or later**  
 　　　また、ワークショップの中でロボットをコントロールする媒体として私物のスマートフォンを使用いただきます。アイフォンのバージョンが17.3.1以下の場合はそれ以上に更新をよろしくお願いします。今回ワークショップのためということで皆様に私物スマートフォンを使用いただく許可は特別にいただいています。    
 **- An iPhone provided by the company doesn't work on this workshop. Please bring your personal phone to the workshop.**     
