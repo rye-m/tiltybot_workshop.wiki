@@ -49,16 +49,16 @@ It might take a while. Need to wait until it finishes on the right bottom.
 ### 4. Build the project
 1. Open tilty-bot repo.   
 The ant icon -> Quick access -> Open -> Select the tilty-bot Repo. 
-蟻マークを押してPlatformIO を開き、Quick accessから「Open」を押して手順２でパソコンのローカル（デスクトップなど）にクローンしたTiltybotのレポジトリを取り込む。
+蟻マークを押してPlatformIO を開き、Quick accessから「Open」を押して手順２でパソコンのローカル（デスクトップなど）にクローンしたTiltybotのレポジトリを取り込む。  
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image12.png" width="600">　　
 
 2. Hit the First icon (Files) and then select Platformio.ini file. 
-左端タブの1番上のファイルアイコン（※３）をから、tiltybot-mainの中にあるplatformio.iniを選択する。（※４）
+左端タブの1番上のファイルアイコン（※３）をから、tiltybot-mainの中にあるplatformio.iniを選択する。（※４）  
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image10.png" width="600">   
 
 3. Build the project
 Hit the build button and build it.
-ビルドボタン(一番下の✓マーク)を押し、ビルドを開始する（※５）
+ビルドボタン(一番下の✓マーク)を押し、ビルドを開始する（※５）  
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image15.png" width="900">
 
 
