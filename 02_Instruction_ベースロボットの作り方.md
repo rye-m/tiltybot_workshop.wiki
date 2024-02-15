@@ -85,6 +85,7 @@ Filesystem imageをアップロードする。
 下記のコンセントボタン（※８）からシリアルモニターを開き、IPアドレスを確認する。IPアドレスが表示されない場合は、デバイス（ロボット）の表面にある黒いリセットボタンを押してから再度確認する。
   
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image18.png" width="300">  
+
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7790.jpg" width="200">  
 <br>
 
