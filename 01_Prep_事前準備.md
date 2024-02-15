@@ -45,6 +45,7 @@ It might take a while. Need to wait until it finishes on the right bottom.
   
   
   
+
 > 3-3
 . Hit the “Reload now” from right bottom  
 ”Reload now”　と書かれているボタンを押してリロードする。
