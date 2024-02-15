@@ -12,6 +12,7 @@ After that, you can build a base-robot using the kits.
 - Make sure that you are using iOS 17.3 or later (If you will use iPhone)  
 - Make sure that you are using MacOS Sonoma or later (If you will use Mac)  
 - Be aware that you can't use "company-phone" for this workshop  
+- Attach TinyPICO and Dynamixels to your laptop  
 ‐ 下記の通り、ロボットのコア部分とPCをUSBケーブルで接続する。  
 
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7822.jpg" width="300">
