@@ -86,13 +86,13 @@ Filesystem imageをアップロードする。
 
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image18.png" width="300">
 
-Reset Butten  
-リセットボタン
+↓Reset Butten  （リセットボタン）
 
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7790.jpg" width="300">  
-
-
-
+　　
+　　
+　　
+　　
 6-2. Connect your phone to the wifi  
 
 スマホの設定画面で先ほど自分で設定したWifiが飛んでいることを確認し、そのWifiに自分で設定したパスワードを入力してスマホを接続する。
