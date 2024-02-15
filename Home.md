@@ -9,11 +9,5 @@
 
 - [03_Hardware](https://github.com/rye-m/tiltybot_workshop/wiki/03_Hardware)  
 
-Home
-Welcome to the tiltybot_workshop wiki!
-01_Prep_事前準備
-02_Instruction_ベースロボットの作り方
-03_Hardware
-
 
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/Workshop_GenAI_illust.jpg" width="400">
