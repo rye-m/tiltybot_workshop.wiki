@@ -1,26 +1,26 @@
 # Instruction/ベースロボットの作り方
 
-This base-robot has 3 different control modes(ロボットの基本的な動き): 
-- drive mode: This lets you build a small driving mobile robot
-　ドライブモード：このモードでは、車輪を使って動き回るロボットを作れます
-- tilty mode: This lets you build a simple dashboard robot we designed that can turn and look around
-　傾きモード：このモードでは、顔を傾けられるロボットを作れます（傾く機能を必ずしも顔の動きとして使う必要はないです）
-- 2motor mode: This lets you control each motor's position from 0-360°. It can be helpful for designing your own robot.
-　２モーターモード：このモードでは、２つのモーターが０－３６０°動かせます。
+This base-robot has 3 different control modes(ロボットの基本的な動き):   
+- drive mode: This lets you build a small driving mobile robot  
+　<sub>ドライブモード：このモードでは、車輪を使って動き回るロボットを作れます</sub>  
+- tilty mode: This lets you build a simple dashboard robot we designed that can turn and look around  
+　<sub>傾きモード：このモードでは、顔を傾けられるロボットを作れます（傾く機能を必ずしも顔の動きとして使う必要はないです）</sub>  
+- 2motor mode: This lets you control each motor's position from 0-360°. It can be helpful for designing your own robot.  
+　<sub>２モーターモード：このモードでは、２つのモーターが０－３６０°動かせます。  </sub>
 
-In this instruction, you need to upload the app you build beforehand to TinyPICO.  
-After that, you can build a base-robot using the kits.
-本インストラクションでは、先にソフトウェアの設定を行いその後ハードウェアの組み立てを行います。
+In this instruction, you need to upload the app you build beforehand to TinyPICO.    
+After that, you can build a base-robot using the kits.  
+　<sub>本インストラクションでは、先にソフトウェアの設定を行いその後ハードウェアの組み立てを行います。</sub>
 
-## Before you start（始める前に）...  
-- Make sure you are using iOS 17.3 or later (iPhone users)
-　iPhoneの方はiOSが１７．３以上にする  
-- Make sure you are using MacOS Sonoma or later (Mac users)
-　Macの方はOSがSonoma以上にバージョンアップを行っておく  
-- Be aware you can't use "company-phone" for this workshop
-　会社携帯は使えません  
-- Attach TinyPICO and Dynamixels to your laptop  
-　下記の通り、ロボットのコア部分とPCをUSBケーブルで接続する。  
+## Before you start（始める前に）...    
+- Make sure you are using iOS 17.3 or later (iPhone users)  
+　　<sub>iPhoneの方はiOSが１７．３以上にする    </sub>
+- Make sure you are using MacOS Sonoma or later (Mac users)  
+　　<sub>Macの方はOSがSonoma以上にバージョンアップを行っておく  </sub>    
+- Be aware you can't use "company-phone" for this workshop  
+　　<sub>会社携帯は使えません    </sub>
+- Attach TinyPICO and Dynamixels to your laptop    
+　　<sub>下記の通り、ロボットのコア部分とPCをUSBケーブルで接続する。  </sub>
 
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7822.jpg" width="300">
 
