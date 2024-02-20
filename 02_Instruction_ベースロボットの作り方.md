@@ -43,18 +43,19 @@ For example, the following images show it's 2motor mode.
 <!--<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive.png" width="300">-->
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/SelectingMode.png" width="300">
 
-For the rest of this section we will keep the robot in 2motor mode. When you decide which kind of robot to build you can change the mode in this step.
+For the rest of this section we will keep the robot in 2motor mode. When you decide which kind of robot to build you can change the mode in this step.  
+<sub>以降の手順では、2motorモードを使用します。他のモードを使用したいときは、上記手順でモードの変更を行ってください</sub> 
 
 ### 2: Set Wifi info
 
 Your robot will host a local web server and a wifi network (*without internet*). You can then join this network on your phone and go to a web page to control the robot. There are many groups and we want to make sure each robot has its own network.
  Edit `network.h` and set up wifi ssid (ssid need to be unique, so we recommend you use your name).  
+　<sub>このデバイスはローカルネットワークのホストとなることができます（インターネットには接続できない）。このローカルネットワークにスマホ経由で参加することで、Webブラウザからロボットを操作することができます。`network.h`を編集して、WifiのSSIDとパスワードを設定してください。ネットワーク名は各自異なる名前を設定してください（分かりやすいようグループ名での命名を推奨します）。</sub> 
  <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/networkh.png" width="500"> 
 
 ### 3. Upload the microcontroller code to TinyPICO
- We need to upload two kinds of code to the microcontroller. First we will upload the firmware which is written in C++. This is what tells the controller to host a wifi network, start a web server, and communicate with the robot and the browser. All of these functions are specified in the `src` directory.
- Upload firmware data to the device by hitting the upload button (also at the bottom "->")  
-下記の右矢印のボタン（※６）を押し、編集したファイルをデバイスに書き込む（アップロードする)
+ We need to upload two kinds of code to the microcontroller. First we will upload the firmware which is written in C++. This is what tells the controller to host a wifi network, start a web server, and communicate with the robot and the browser. All of these functions are specified in the `src` directory. Upload firmware data to the device by hitting the upload button (also at the bottom "->")  　
+<sub>　マイクロコントローラー（TinyPICO）に、2種類のコードをアップロードします。一つ目はC++で書かれたファームウェアで、このコードはWiFiネットワークをホストしたり、Webサーバを立ち上げたり、ロボットやWebブラウザと通信するような機能を担当しています。下記の右矢印のボタン（※６）を押し、編集したファイルをデバイスに書き込んでください（アップロード)</sub>
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/Upload.png" width="300">  
 
 下記のように表示されれば書き込み完了  
@@ -63,12 +64,10 @@ Your robot will host a local web server and a wifi network (*without internet*).
 ### 4. Build Filesystem image
 The second kind of code is the browser client code. This is the HTML, JavaScript, and CSS that runs on the browser on your phone. It is stored in the `data` folder. We need to upload it to the TinyPico in flash memory that is separate from the rest of the firmware. First we need to build it:  
 Ant icon -> Platform -> Build Filesystem Image  
-Filesystem imageをビルドする。「蟻アイコン（※２大きいほう）」→　「Platform」→「Build Filesystem Image」
-
+<sub> 2つ目のコードは、ブラウザ用のコードです。HTMLやJavaScript、CSSを使ったブラウザ上で動くツールを構築しています。このファイルは、一度アップロードすれば、コードを修正しない限り再アップロードする必要なありません。「蟻アイコン（※２大きいほう）」→　「Platform」→「Build Filesystem Image」でFilesystem imageをビルドしてください。</sub>
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/SerialMonitor.png" width="200">
 
-下記のように表示されれば書き込み完了。
-
+下記のように表示されれば書き込み完了。 <br>
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image7.png" width="300">
 
 ### 5. Upload Filesystem image
@@ -81,8 +80,7 @@ Filesystem imageをアップロードする。
 
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image9.png" width="300">
 
-下記のように表示されれば書き込み完了。
-
+下記のように表示されれば書き込み完了。 <br>
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image7.png" width="300">
 
 
