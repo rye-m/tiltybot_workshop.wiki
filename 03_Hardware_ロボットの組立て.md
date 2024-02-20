@@ -3,7 +3,7 @@ In the afternoon session we will encourage you to try building your own robot. F
 午後のセッションでは自由にロボットを作っていただきますが、本セッションでは下記2つの中からどちらかを選んでいただき、試しに一度作っていただきロボットの構造について理解を深めていただくということを行います。
 
 
-| Driving Robot | Dashboard Robot |
+| Driving Robot | Pan-Tilt Robot |
 |---------------|----------------|
 | <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive_mode2.gif" width="300"> |  <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/PanTilt_1.gif" width="300"> |
 
