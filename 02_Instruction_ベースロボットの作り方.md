@@ -140,8 +140,8 @@ In addition to movement, we would like our robot to make sounds. In this section
 
 **2. How to use Audio function for Tiny PICO**. 
 > 2-1. Connect your phone to the router with your wifi network.
-> In the browser, connect to `https://{IP address}/index.html`. If requested, allow the website access to the microphone.  
-> スマホのブラウザで`https://{IP address}/audio.html`に接続を行う。もし、マイクへのアクセス許可を求められた場合は、アクセスを許可する.   
+> In the browser, connect to `https://{IP address}/sounds.html`. If requested, allow the website access to the microphone.  
+> スマホのブラウザで`https://{IP address}/sounds.html`に接続を行う。もし、マイクへのアクセス許可を求められた場合は、アクセスを許可する.   
 > <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_8798.PNG" width="300">
 > <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_8797.PNG" width="300">  
 
