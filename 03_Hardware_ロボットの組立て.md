@@ -32,7 +32,7 @@ Build the robot like the picture below. Connect the board to your laptop for the
 >
 > 4. Attach 2 Dynamixels and a roller ball to the base in the middle. The wheels should form a triangle.  
      2つのモータと、360度タイヤをダンボールで作った台に貼り付ける。この際、モータ2つとタイヤの位置が三角形になりきちんとバランスを取れるよう配置する。  
-> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7819.jpg" width="200">. 
+> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7819.jpg" width="200"> 
 > <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7844.jpg" width="200">
 >
 > 5. Make sure you upload the Drive mode code to the robot by editing `platformio.ini`. Add a comment (;) in front of `;+<2motor.cpp>` and uncommenting `+<drive.cpp>`. Upload the new firmware by pressing the small arrow button on the bottom of the screen.  
