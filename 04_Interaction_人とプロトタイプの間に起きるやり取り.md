@@ -3,7 +3,7 @@
 You can use this function to try "Wizard of Oz"------.
 In this instruction, we are going to learn how to ---.
 
-## Deliverables for this stage are: 
+## Deliverables are: 
 1. 3+ Storyboards
 1. 3 Sketches/photos of the robot's form
 1. Any reflections you have on the process
