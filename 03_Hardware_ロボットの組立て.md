@@ -1,5 +1,5 @@
 ## Hardware Instructions
-In the afternoon session we will encourage you to try building your own robot. For now, we have provided instructions for two example robots, a driving robot and a dashboard robot. As a team pick which robot you want to build.
+In the afternoon session we will encourage you to try building your own robot. For now, we have provided instructions for two example robots, a driving robot and a dashboard robot. As a team pick which robot you want to build.  
 午後のセッションでは自由にロボットを作っていただきますが、本セッションでは下記2つの中からどちらかを選んでいただき、試しに一度作っていただきロボットの構造について理解を深めていただくということを行います。
 
 
@@ -11,7 +11,7 @@ In the afternoon session we will encourage you to try building your own robot. F
 
 
 ### 1. Build the base robot
-Build the robot like the picture below. Connect the board to your laptop for the next step.  
+Build the robot like the picture below. Connect the board to your laptop for the next step.    
 写真のようにロボットのコア部分を組み立て、USB　A－Cケーブルを使ってPCと接続する。  
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7787.JPG" width="500"> 
 
@@ -19,7 +19,7 @@ Build the robot like the picture below. Connect the board to your laptop for the
 
 #### Drive mode:
 > 1. Screw the axle piece show below to a motor.  
->    ネジを用いて、白い軸パーツをタイヤに取り付ける.  
+>    ネジを用いて、白い軸パーツをタイヤに取り付ける.    
 > <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7785.jpg" width="200">
 >
 > 2. Insert the axle into the wheel  
@@ -48,23 +48,23 @@ Build the robot like the picture below. Connect the board to your laptop for the
 > ![drive mode video](https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive_mode2.gif)  
  
 <!-- 
-##### 2motors mode:
+##### 2motors mode:  
  2motors mode: After connect the page, press activate toggle and play with your robot.    
  スマホでリンク先に接続した後、画面のアクティブに☑をいれ、2つのバーを左右にスライドさせることでモーターを操作する.
  
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/2motor.png" width="400">   -->
 
 
-#### Pan-Tilt mode:
-> 1.  By the end of [02_Instruction](./02_Instruction_ベースロボットの作り方.md) your robot should be in 2motor mode. Connect your phone to the wifi network with your name. Ignore any notifications that say you don't have internet. Go to the website that is printed in the serial monitor, if you don't see it, try pressing the reset button. The URL will look like `HTTPS://192.168.XX.YY/2motor.html` where `XX` and `YY` are numbers.  
+#### Pan-Tilt mode:  
+> 1.  By the end of [02_Instruction](./02_Instruction_ベースロボットの作り方.md) your robot should be in 2motor mode. Connect your phone to the wifi network with your name. Ignore any notifications that say you don't have internet. Go to the website that is printed in the serial monitor, if you don't see it, try pressing the reset button. The URL will look like `HTTPS://192.168.XX.YY/2motor.html` where `XX` and `YY` are numbers.   
 > <sub> [02_命令](./02_命令_ベース ロボットの作り方.md) が終わるまでに、ロボットは 2 モーター モードになっているはずです。自分の名前を使用して携帯電話を Wi-Fi ネットワークに接続します。インターネットに接続できないという通知は無視してください。シリアル モニターに表示される Web サイトにアクセスします。表示されない場合は、リセット ボタンを押してみてください。 URL は「HTTPS://192.168.XX.YY/2motor.html」のようになります。「XX」と「YY」は数字です。 </sub>  
 >     <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/2motormode_ip.png" width="400"> 
 >
-> 2. After you connect to the page, set both motor positions to 0. The motors need to be in this position to correctly assemble the robot. 
+> 2. After you connect to the page, set both motor positions to 0. The motors need to be in this position to correctly assemble the robot.  
 > <sub> 初期設定：Webページに接続した後、両方のモーター位置を 0 に設定します。ロボットを正しく組み立てるには、モーターがこの位置にある必要があります。</sub>   
 >     <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7806.PNG" width="150">  
 >
-> 3. Attach the robot "head" as depicted in the image below. It should be "looking" forward while still in the 0 position. You screw up through the hinge bracket into the small holes on the motor front. ** Make sure you use motor "1" **
+> 3. Attach the robot "head" as depicted in the image below. It should be "looking" forward while still in the 0 position. You screw up through the hinge bracket into the small holes on the motor front. ** Make sure you use motor "1" **  
 > <sub> 以下の図に示すように、ロボットの「ヘッド」を"1番"のモーターに取り付けます。0 の位置にある間は前方を「向いている」はずです。短い方のネジを用いて、ヒンジブラケットをモータ前面に固定します。</sub>  
 >     <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7811.JPG" width="400">   
 >
