@@ -1,5 +1,7 @@
 ## Hardware Instructions
 In the afternoon session we will encourage you to try building your own robot. For now, we have provided instructions for two example robots, a driving robot and a dashboard robot. As a team pick which robot you want to build.
+午後のセッションでは自由にロボットを作っていただきますが、本セッションでは下記2つの中からどちらかを選んでいただき、試しに一度作っていただきロボットの構造について理解を深めていただくということを行います。
+
 
 | Driving Robot | Dashboard Robot |
 |---------------|----------------|
@@ -17,21 +19,28 @@ Build the robot like the picture below. Connect the board to your laptop for the
 
 #### Drive mode:
 > 1. Screw the axle piece show below to a motor.  
+>    ネジを用いて、白い軸パーツをタイヤに取り付ける.  
 > <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7785.jpg" width="200">
 >
 > 2. Insert the axle into the wheel  
+>    白いパーツをタイヤに差し込む.      
 > <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7817.jpg" width="200">
 >
-> 3. Build a base with cardboard  
+> 3. Build a base with cardboard   
+>    ダンボールを使ってモータを取り付ける台をつける.  
 > <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7818.jpg" width="200">
 >
-> 4. Attach 2 Dynamixels and a roller ball to the base in the middle. The wheels should form a triangle.
-> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7819.jpg" width="200">
+> 4. Attach 2 Dynamixels and a roller ball to the base in the middle. The wheels should form a triangle.  
+     2つのモータと、360度タイヤをダンボールで作った台に貼り付ける。この際、モータ2つとタイヤの位置が三角形になりきちんとバランスを取れるよう配置する。  
+> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7819.jpg" width="200">. 
+> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7844.jpg" width="200">
 >
-> 5. Make sure you upload the Drive mode code to the robot by editing `platformio.ini`. Add a comment (;) in front of `;+<2motor.cpp>` and uncommenting `+<drive.cpp>`. Upload the new firmware by pressing the small arrow button on the bottom of the screen.
+> 5. Make sure you upload the Drive mode code to the robot by editing `platformio.ini`. Add a comment (;) in front of `;+<2motor.cpp>` and uncommenting `+<drive.cpp>`. Upload the new firmware by pressing the small arrow button on the bottom of the screen.  
+>    `platformio.ini`を編集し、Driveモードを選択する。その後コードをアップロードする。  
 > <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/drivemode_upload.png" width="200">
 >
-> 6. Connect your phone to the wifi network with your name. Ignore any notifications that say you don't have internet. Go to the website that is printed in the serial monitor, if you don't see it, try pressing the reset button. The URL will look like `HTTPS://192.168.XX.YY/drive.html` where `XX` and `YY` are numbers.
+> 6. Connect your phone to the wifi network with your name. Ignore any notifications that say you don't have internet. Go to the website that is printed in the serial monitor, if you don't see it, try pressing the reset button. The URL will look like `HTTPS://192.168.XX.YY/drive.html` where `XX` and `YY` are numbers.  
+    先ほど任意に設定したWifiに、スマホを接続する。「インターネット無し」や「接続がプライベートではありません」等のエラーは全部無視してよい。シリアルモニタにURLが表示されるので、そのアドレスにスマホのブラウザ経由でアクセスを行う。URLが表示されない場合は、デバイスのリセットボタンを押して、URLを表示させる。URL は`HTTPS://192.168.XX.YY/drive.html` のように表示される（ `XX` と `YY` は数字）。     <br>
 > <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/Drivemode_IPaddress.png" width="200">
 >
 > 7. After you connect to the page, press activate toggle and play with your robot.    
