@@ -7,7 +7,7 @@ In this instruction, we are going to learn how to ---.
 1. 3+ Storyboards
 1. 3 Sketches/photos of the robot's form
 1. Any reflections you have on the process
-1. Videos of 3 prototyped interactions
+1. Videos of 1+ prototyped interactions
 
 ## Overview
 For this assignment, you are going to:
