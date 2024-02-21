@@ -16,13 +16,11 @@ A) [Plan](#part-a-plan)
 
 B) [Act out the interaction](#part-b-act-out-the-interaction) 
 
-C) [Prototype the device](#part-c-prototype-the-device)
+C) [Wizard the device](#part-c-wizard-the-device) 
 
-D) [Wizard the device](#part-d-wizard-the-device) 
+D) [Consider the robot's form](#part-d-consider-the-robots-form)
 
-E) [Consider the robot's form](#part-e-consider-the-robots-form)
-
-F) [Record the interaction](#part-f-record)
+E) [Record the interaction](#part-e-record)
 
 ## Part A. Plan 
 
@@ -58,9 +56,7 @@ Try physically acting out the interaction you planned. For now, you can just pre
 \*\***Are there new ideas that occur to you or your collaborators that come up from the acting?**\*\*
 
 
-## Part C. Prototype the device
-
-## Part D. Wizard the device
+## Part C. Wizard the device
 Take a little time to set up the wizarding set-up that allows for someone to remotely control the device while someone acts with it. 
 
 \*\***Include your first attempts at recording the set-up video here.**\*\*
@@ -70,7 +66,7 @@ Now, change the goal within the same setting, and update the interaction with th
 \*\***Show the follow-up work here.**\*\*
 
 
-## Part E. Consider the robot's form
+## Part D. Consider the robot's form
 
 Only now should you start worrying about what the device should look like. Develop three costumes so that you can use your phone as this device.
 
@@ -80,7 +76,7 @@ Think about the setting of the device: is the environment a place where the devi
 
 \*\***What concerns or opportunities are influencing the way you've designed the device to look?**\*\*
 
-## Part F. Record
+## Part E. Record
 
 \*\***Take a video of your prototyped interaction.**\*\*
 
