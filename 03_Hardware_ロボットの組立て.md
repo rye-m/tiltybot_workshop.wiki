@@ -40,8 +40,8 @@ Build the robot like the picture below. Connect the board to your laptop for the
 >    `platformio.ini`を編集し、Driveモードを選択する。その後コードをアップロードする。  ※モードによってアクセスするURLの下記の部分が変わるので注意する。
 > <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/drivemode_upload.png" width="200">
 >
->※モードによってアクセスするURLの下記の部分が変わるので注意する。
-> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/URL.png" width="200">
+>※モードによってアクセスするURLの下記の部分が変わるので注意する。   
+> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/URL.png" width="300">
 
 
 > 6. Connect your phone to the wifi network with your name. Ignore any notifications that say you don't have internet. Go to the website that is printed in the serial monitor, if you don't see it, try pressing the reset button. The URL will look like `HTTPS://192.168.XX.YY/drive.html` where `XX` and `YY` are numbers.  
