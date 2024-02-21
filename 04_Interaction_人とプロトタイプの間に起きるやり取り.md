@@ -7,7 +7,7 @@ In this instruction, we are going to learn how to ---.
 1. 3+ Storyboards
 1. 3 Sketches/photos of the robot's form
 1. Any reflections you have on the process
-1. Videos of 1+ prototyped interactions
+1. 1+ video(s) of prototyped interactions
 
 ## Overview
 For this assignment, you are going to:
@@ -81,7 +81,7 @@ Now, hange the goal within the same setting, and update the interaction with the
 \*\***Show the follow-up work here.**\*\*
 
 
-## Part E. Costume the device
+## Part E. Consider the robot's form
 
 Only now should you start worrying about what the device should look like. Develop three costumes so that you can use your phone as this device.
 
