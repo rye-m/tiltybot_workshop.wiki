@@ -1,6 +1,6 @@
 ## Hardware Instructions
 In the afternoon session we will encourage you to try building your own robot. For now, we have provided instructions for two example robots, a driving robot and a dashboard robot. As a team pick which robot you want to build.  
-午後のセッションでは自由にロボットを作っていただきますが、本セッションでは下記2つの中からどちらかを選んでいただき、試しに一度作っていただきロボットの構造について理解を深めていただくということを行います。※ティルティロボット(Tilty robot)
+午後のセッションでは自由にロボットを作っていただきますが、本セッションでは下記2つの中からどちらかを選んでいただき、試しに一度作っていただきロボットの構造について理解を深めていただくということを行います。※ティルティロボット(Tilty robot)を作る際は必ず事前に２モーターモードを試して、モーターの位置をゼロに設定してから行ってください。
 
 
 | Driving Robot | Tilty Robot |
