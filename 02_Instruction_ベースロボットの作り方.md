@@ -22,7 +22,7 @@ After that, you can build a base-robot using the kits.
 - Attach TinyPICO and Dynamixels to your laptop    
 　　<sub>下記の通り、ロボットのコア部分とPCをUSBケーブルで接続する。  </sub>
 
-<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7822.jpg" width="300">
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7822.jpg" width="500">
 
 ## Software Instructions
 ### 1. Change settings
@@ -41,7 +41,7 @@ For example, the following images show it's 2motor mode.
 （下記画像は2motorモードが有効化されていることを示している）　　　　
 
 <!--<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive.png" width="300">-->
-<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/SelectingMode.png" width="300">
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/SelectingMode.png" width="400">
 
 For the rest of this section we will keep the robot in 2motor mode. When you decide which kind of robot to build you can change the mode in this step.  
 <sub>以降の手順では、2motorモードを使用します。他のモードを使用したいときは、上記手順でモードの変更を行ってください</sub> 
@@ -51,20 +51,23 @@ For the rest of this section we will keep the robot in 2motor mode. When you dec
 Your robot will host a local web server and a wifi network (*without internet*). You can then join this network on your phone and go to a web page to control the robot. There are many groups and we want to make sure each robot has its own network.
  Edit `network.h` and set up wifi ssid (ssid need to be unique, so we recommend you use your name).  
 　<sub>このデバイスはローカルネットワークのホストとなることができます（インターネットには接続できない）。このローカルネットワークにスマホ経由で参加することで、Webブラウザからロボットを操作することができます。`network.h`を編集して、WifiのSSIDとパスワードを設定してください。ネットワーク名は各自異なる名前を設定してください（分かりやすいようグループ名での命名を推奨します）。</sub> 
- <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/networkh.png" width="500"> 
+ <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/networkh.png" width="600"> 
 
 ### 3. Upload the microcontroller code to TinyPICO
  We need to upload two kinds of code to the microcontroller. First we will upload the firmware which is written in C++. This is what tells the controller to host a wifi network, start a web server, and communicate with the robot and the browser. All of these functions are specified in the `src` directory. Upload firmware data to the device by hitting the upload button (also at the bottom "->")  　
 <sub>　マイクロコントローラー（TinyPICO）に、2種類のコードをアップロードします。一つ目はC++で書かれたファームウェアで、このコードはWiFiネットワークをホストしたり、Webサーバを立ち上げたり、ロボットやWebブラウザと通信するような機能を担当しています。下記の右矢印のボタン（※６）を押し、編集したファイルをデバイスに書き込んでください（アップロード)</sub>
-<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/Upload.png" width="300">  
+
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/Upload.png" width="700">  
 
 下記のように表示されれば書き込み完了  
-<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image7.png" width="300">  
+
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image7.png" width="500">  
 
 ### 4. Build Filesystem image
 The second kind of code is the browser client code. This is the HTML, JavaScript, and CSS that runs on the browser on your phone. It is stored in the `data` folder. We need to upload it to the TinyPico in flash memory that is separate from the rest of the firmware. First we need to build it:  
 Ant icon -> Platform -> Build Filesystem Image  
 <sub> 2つ目のコードは、ブラウザ用のコードです。HTMLやJavaScript、CSSを使ったブラウザ上で動くツールを構築しています。このファイルは、一度アップロードすれば、コードを修正しない限り再アップロードする必要なありません。「蟻アイコン（※２大きいほう）」→　「Platform」→「Build Filesystem Image」でFilesystem imageをビルドしてください。</sub>
+
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/SerialMonitor.png" width="200">
 
 下記のように表示されれば書き込み完了。 <br>
@@ -89,7 +92,7 @@ Filesystem imageをアップロードする。
 (If there is no IP address shown on the serial monitor, you should press the reset button on the device)  
 下記のコンセントボタン（※８）からシリアルモニターを開き、IPアドレスを確認する。IPアドレスが表示されない場合は、デバイス（ロボット）の表面にある黒いリセットボタンを押してから再度確認する。
 
-<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image18.png" width="300">
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/image18.png" width="700">
 
 ↓Reset Butten  （リセットボタン）
 
@@ -114,8 +117,10 @@ Visual Studio Code のTerminalに表示されているリンク先に私用の�
 6-4. Check if there is the connection between your phone and the TinyPICO.(コネクションの確認)
 If you successfully to connect your phone to Tiny PICO, you will see the control panel shown below. Hit the "Activate" button, and move the circle on the slide bar. If there are numbers shown in the serial monitor, you are connected.
 もしスマートフォンとロボットの接続がうまくいっていた場合は、スマートフォン上の円を触るとVisual Studio CodeのTerminal画面に数値が表示される。スマートフォンをコントロールして、その数値が変わることが確認できれば接続が成功している。
-<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7806.PNG" width="150"> 
-<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/connectionestablished.png" width="250"> 
+
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7806.PNG" width="300"> 
+
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/connectionestablished.png" width="700"> 
 
 Enjoy messing around with the motors.  
 PLEASE MAKE SURE THAT BOTH MOTORS' POSITION SHOULD BE 0 BEFORE YOU UNPLUG THEM!! You don't have to do this every time, but it will be helpful for later.
@@ -127,36 +132,38 @@ PLEASE MAKE SURE THAT BOTH MOTORS' POSITION SHOULD BE 0 BEFORE YOU UNPLUG THEM!!
 In addition to movement, we would like our robot to make sounds. In this section, you will learn how to use Audio feature of this app. 
 
 **1. Connect to a bluetooth speaker**
-> 1-1. Turn on a bluetooth speaker by pressing the power button.
->  Bluetoothスピーカーの電源を入れる。  
-> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7758.png" width="300">   
+1-1. Turn on a bluetooth speaker by pressing the power button.
+Bluetoothスピーカーの電源を入れる。  
 
-> 1-2. Have another member of your group connect their phone to the same wifi network. connect their phone to the bluetooth speaker. 
->  Bluetoothスピーカにスマホを接続する. (TODO: add a link for the instruction of the speaker).  
-> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_8803.PNG" width="300"> 
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7758.png" width="300">   
+
+1-2. Have another member of your group connect their phone to the same wifi network. connect their phone to the bluetooth speaker. 
+Bluetoothスピーカにスマホを接続する. (TODO: add a link for the instruction of the speaker).  
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_8803.PNG" width="300"> 
 
 
 **2. How to use Audio function for Tiny PICO**. 
-> 2-1. Connect your phone to the router with your wifi network.
-> In the browser, connect to `https://{IP address}/sounds.html`. If requested, allow the website access to the microphone.  
-> スマホのブラウザで`https://{IP address}/sounds.html`に接続を行う。もし、マイクへのアクセス許可を求められた場合は、アクセスを許可する.   
-> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_8798.PNG" width="300">
-> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_8797.PNG" width="300">  
+2-1. Connect your phone to the router with your wifi network.
+In the browser, connect to `https://{IP address}/sounds.html`. If requested, allow the website access to the microphone.  
+スマホのブラウザで`https://{IP address}/sounds.html`に接続を行う。もし、マイクへのアクセス許可を求められた場合は、アクセスを許可する.   
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_8798.PNG" width="300">
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_8797.PNG" width="300">  
 
-> 2-2. Start and stop recording  
-> Hit the "record" button and start recording. when it's recording, the number on the screen counts up. In order to finish recording, hit the > "Stop" button.  
-> "record"ボタンを押し録音を開始する。録音中は画面に表示されるタイマーで、録音時間を確認することができる。録音を終了するには、"Stop"ボタンを押す。  
-> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_8799.PNG" width="300">   
+2-2. Start and stop recording  
+Hit the "record" button and start recording. when it's recording, the number on the screen counts up. In order to finish recording, hit the > "Stop" button.  
+"record"ボタンを押し録音を開始する。録音中は画面に表示されるタイマーで、録音時間を確認することができる。録音を終了するには、"Stop"ボタンを押す。  
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_8799.PNG" width="300">   
 
-> 2-3. Save recording  
-> After you hit the "Stop" button, the pop-up will appears. You need to name the recording, and hit the "OK" button to save the data.  
-> "Stop"ボタンを押した後"\'名前をつけて保存'のポップアップが出るので、任意の名前を入力した後に"OK"ボタンを押す.  
-> img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_8801.PNG" width="300">  
+2-3. Save recording  
+After you hit the "Stop" button, the pop-up will appears. You need to name the recording, and hit the "OK" button to save the data.  
+"Stop"ボタンを押した後"\'名前をつけて保存'のポップアップが出るので、任意の名前を入力した後に"OK"ボタンを押す.  
+img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_8801.PNG" width="300">  
 
->  2-4. Play recording
-> In order to play sound, hit the play button.  
-> 再生ボタンを押すことで、録音した音の再生. 
-> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_8800.PNG" width="300">  
+2-4. Play recording
+In order to play sound, hit the play button.  
+再生ボタンを押すことで、録音した音の再生. 
+
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_8800.PNG" width="300">  
 
 
 <br>
