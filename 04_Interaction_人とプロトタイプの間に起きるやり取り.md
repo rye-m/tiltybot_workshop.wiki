@@ -1,8 +1,5 @@
 # 04 Interaction/人とプロトタイプの間に起きるやり取り
 
-You can use this function to try "Wizard of Oz"------.
-In this instruction, we are going to learn how to ---.
-
 ## Deliverables are: 
 1. 3+ Storyboards
 1. 3 Sketches/photos of the robot's form
@@ -42,11 +39,6 @@ Storyboards are a tool for visually exploring a users interaction with a device.
 
 \*\***Create your storyboards**\*\*
 
-Present your ideas to the other people in your breakout room (or in small groups). You can just get feedback from one another or you can work together on the other parts of the lab.
-
-\*\***Summarize feedback you got here.**\*\*
-
-
 ## Part B. Act out the Interaction
 
 Try physically acting out the interaction you planned. For now, you can just pretend the device is doing the things you’ve scripted for it. 
@@ -68,7 +60,7 @@ Now, change the goal within the same setting, and update the interaction with th
 
 ## Part D. Consider the robot's form
 
-Only now should you start worrying about what the device should look like. Develop three costumes so that you can use your phone as this device.
+Only now should you start worrying about what the device should look like. Develop three "costumes" so that you can use your phone as this device.
 
 Think about the setting of the device: is the environment a place where the device could overheat? Is water a danger? Does it need to have bright colors in an emergency setting?
 
