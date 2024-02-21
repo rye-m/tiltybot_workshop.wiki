@@ -51,13 +51,6 @@ Try physically acting out the interaction you planned. For now, you can just pre
 ## Part C. Wizard the device
 Take a little time to set up the wizarding set-up that allows for someone to remotely control the device while someone acts with it. 
 
-\*\***Include your first attempts at recording the set-up video here.**\*\*
-
-Now, change the goal within the same setting, and update the interaction with the paper prototype. 
-
-\*\***Show the follow-up work here.**\*\*
-
-
 ## Part D. Consider the robot's form
 
 Only now should you start worrying about what the device should look like. Develop three "costumes" so that you can use your phone as this device.
@@ -71,6 +64,3 @@ Think about the setting of the device: is the environment a place where the devi
 ## Part E. Record
 
 \*\***Take a video of your prototyped interaction.**\*\*
-
-\*\***Please indicate anyone you collaborated with.**\*\*
-Be generous in acknowledging their contributions! And also recognizing any other influences (e.g. from YouTube, Github, Twitter) that informed your design. 
