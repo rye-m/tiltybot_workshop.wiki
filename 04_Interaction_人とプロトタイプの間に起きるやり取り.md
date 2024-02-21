@@ -20,7 +20,7 @@ C) [Prototype the device](#part-c-prototype-the-device)
 
 D) [Wizard the device](#part-d-wizard-the-device) 
 
-E) [Consider the robot's form](#part-e-costume-the-device)
+E) [Consider the robot's form](#part-e-consider-the-robot's-form)
 
 F) [Record the interaction](#part-f-record)
 
