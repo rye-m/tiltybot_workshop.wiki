@@ -1,9 +1,9 @@
 ## Hardware Instructions
 In the afternoon session we will encourage you to try building your own robot. For now, we have provided instructions for two example robots, a driving robot and a dashboard robot. As a team pick which robot you want to build.  
-午後のセッションでは自由にロボットを作っていただきますが、本セッションでは下記2つの中からどちらかを選んでいただき、試しに一度作っていただきロボットの構造について理解を深めていただくということを行います。
+午後のセッションでは自由にロボットを作っていただきますが、本セッションでは下記2つの中からどちらかを選んでいただき、試しに一度作っていただきロボットの構造について理解を深めていただくということを行います。※ティルティロボット(Tilty robot)
 
 
-| Driving Robot | Pan-Tilt Robot |
+| Driving Robot | Tilty Robot |
 |---------------|----------------|
 | <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/drive_mode2.gif" width="300"> |  <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/PanTilt_1.gif" width="300"> |
 
@@ -37,7 +37,8 @@ Build the robot like the picture below. Connect the board to your laptop for the
 > <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7844.jpg" width="200">
 >
 > 5. Make sure you upload the Drive mode code to the robot by editing `platformio.ini`. Add a comment (;) in front of `;+<2motor.cpp>` and uncommenting `+<drive.cpp>`. Upload the new firmware by pressing the small arrow button on the bottom of the screen.  
->    `platformio.ini`を編集し、Driveモードを選択する。その後コードをアップロードする。  
+>    `platformio.ini`を編集し、Driveモードを選択する。その後コードをアップロードする。  ※モードによってアクセスするURLが変わるので注意する。
+
 > <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/drivemode_upload.png" width="200">
 >
 > 6. Connect your phone to the wifi network with your name. Ignore any notifications that say you don't have internet. Go to the website that is printed in the serial monitor, if you don't see it, try pressing the reset button. The URL will look like `HTTPS://192.168.XX.YY/drive.html` where `XX` and `YY` are numbers.  
@@ -62,7 +63,7 @@ Build the robot like the picture below. Connect the board to your laptop for the
 >     <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/2motormode_ip.png" width="400"> 
 >
 > 2. After you connect to the page, set both motor positions to 0. The motors need to be in this position to correctly assemble the robot.  
-> <sub> 初期設定：Webページに接続した後、両方のモーター位置を 0 に設定します。ロボットを正しく組み立てるには、モーターがこの位置にある必要があります。</sub>   
+> <sub> 初期設定：Webページに接続した後、両方のモーター位置を 0 に設定します。ティルティロボットを正しく組み立てるには、一度２モーターモードにしてモーターが０の位置に直しておく必要があります。ドライブモードを試す場合は不要です。</sub>   
 >     <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7806.PNG" width="150">  
 >
 > 3. Attach the robot "head" as depicted in the image below. It should be "looking" forward while still in the 0 position. You screw up through the hinge bracket into the small holes on the motor front. ** Make sure you use motor "1" **  
