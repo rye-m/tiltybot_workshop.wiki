@@ -68,7 +68,8 @@ Build the robot like the picture below. Connect the board to your laptop for the
 >
 > 2. After you connect to the page, set both motor positions to 0. The motors need to be in this position to correctly assemble the robot.  
 > <sub> 初期設定：Webページに接続した後、両方のモーター位置を 0 に設定します。ティルティロボットを正しく組み立てるには、一度２モーターモードにしてモーターが０の位置に直しておく必要があります。ドライブモードを試す場合は不要です。</sub>   
->     <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7806.PNG" width="150">  
+>     <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/MoterZeroScreenshot.PNG" width="150">  
+>     <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/2motermodeZero.PNG" width="150">  
 >
 > 3. Attach the robot "head" as depicted in the image below. It should be "looking" forward while still in the 0 position. You screw up through the hinge bracket into the small holes on the motor front. ** Make sure you use motor "1" **  
 > <sub> 以下の図に示すように、ロボットの「ヘッド」を"1番"のモーターに取り付けます。0 の位置にある間は前方を「向いている」はずです。短い方のネジを用いて、ヒンジブラケットをモータ前面に固定します。</sub>  
