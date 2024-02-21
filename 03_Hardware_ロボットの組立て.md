@@ -37,10 +37,13 @@ Build the robot like the picture below. Connect the board to your laptop for the
 > <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7844.jpg" width="200">
 >
 > 5. Make sure you upload the Drive mode code to the robot by editing `platformio.ini`. Add a comment (;) in front of `;+<2motor.cpp>` and uncommenting `+<drive.cpp>`. Upload the new firmware by pressing the small arrow button on the bottom of the screen.  
->    `platformio.ini`を編集し、Driveモードを選択する。その後コードをアップロードする。  ※モードによってアクセスするURLが変わるので注意する。
-
+>    `platformio.ini`を編集し、Driveモードを選択する。その後コードをアップロードする。  ※モードによってアクセスするURLの下記の部分が変わるので注意する。
 > <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/drivemode_upload.png" width="200">
 >
+>※モードによってアクセスするURLの下記の部分が変わるので注意する。
+> <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/URL.png" width="200">
+
+
 > 6. Connect your phone to the wifi network with your name. Ignore any notifications that say you don't have internet. Go to the website that is printed in the serial monitor, if you don't see it, try pressing the reset button. The URL will look like `HTTPS://192.168.XX.YY/drive.html` where `XX` and `YY` are numbers.  
     先ほど任意に設定したWifiに、スマホを接続する。「インターネット無し」や「接続がプライベートではありません」等のエラーは全部無視してよい。シリアルモニタにURLが表示されるので、そのアドレスにスマホのブラウザ経由でアクセスを行う。URLが表示されない場合は、デバイスのリセットボタンを押して、URLを表示させる。URL は`HTTPS://192.168.XX.YY/drive.html` のように表示される（ `XX` と `YY` は数字）。     <br>
 > <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/Drivemode_IPaddress.png" width="200">
