@@ -16,24 +16,24 @@ Build the robot like the picture below. Connect the board to your laptop for the
 > <sub>写真のようにロボットのコア部分を組み立て、USB　A－Cケーブルを使ってPCと接続する。</sub>  
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7787.JPG" width="500"> 
 
-
+  
 
 #### Drive mode:
 > 1. Screw the axle piece show below to a motor.  
->    ネジを用いて、白い軸パーツをタイヤに取り付ける.    
+> <sub>    ネジを用いて、白い軸パーツをタイヤに取り付ける.</sub>    
 > <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7785.jpg" width="700">
 > <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/screws_axel.jpg" width="700">
 >
 > 2. Insert the axle into the wheel  
->    白いパーツをタイヤに差し込む.      
+> <sub>   白いパーツをタイヤに差し込む.</sub>      
 > <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7817.jpg" width="700">
 >
 > 3. Build a base with cardboard   
->    ダンボールを使ってモータを取り付ける台をつける.  
+> <sub>   ダンボールを使ってモータを取り付ける台をつける.</sub>  
 > <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7818.jpg" width="700">
 >
 > 4. Attach 2 Dynamixels and a roller ball to the base in the middle. The wheels should form a triangle.  
-     2つのモータと、360度タイヤをダンボールで作った台に貼り付ける。この際、モータ2つとタイヤの位置が三角形になりきちんとバランスを取れるよう配置する。  
+> <sub>   2つのモータと、360度タイヤをダンボールで作った台に貼り付ける。この際、モータ2つとタイヤの位置が三角形になりきちんとバランスを取れるよう配置する。</sub>  
 > <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7819.jpg" width="700"> 
 > <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7844.jpg" width="700">   
 > <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7844.jpg" width="700">
@@ -47,7 +47,7 @@ Build the robot like the picture below. Connect the board to your laptop for the
 
 
 > 6. Connect your phone to the wifi network with your name. Ignore any notifications that say you don't have internet. Go to the website that is printed in the serial monitor, if you don't see it, try pressing the reset button. The URL will look like `HTTPS://192.168.XX.YY/drive.html` where `XX` and `YY` are numbers.  
-    先ほど任意に設定したWifiに、スマホを接続する。「インターネット無し」や「接続がプライベートではありません」等のエラーは全部無視してよい。シリアルモニタにURLが表示されるので、そのアドレスにスマホのブラウザ経由でアクセスを行う。URLが表示されない場合は、デバイスのリセットボタンを押して、URLを表示させる。URL は`HTTPS://192.168.XX.YY/drive.html` のように表示される（ `XX` と `YY` は数字）。     <br>
+> <sub>    先ほど任意に設定したWifiに、スマホを接続する。「インターネット無し」や「接続がプライベートではありません」等のエラーは全部無視してよい。シリアルモニタにURLが表示されるので、そのアドレスにスマホのブラウザ経由でアクセスを行う。URLが表示されない場合は、デバイスのリセットボタンを押して、URLを表示させる。URL は`HTTPS://192.168.XX.YY/drive.html` のように表示される（ `XX` と `YY` は数字）。</sub>     <br>
 > <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/Drivemode_IPaddress.png" width="700">
 >
 > 7. After you connect to the page, press activate toggle and play with your robot.    
@@ -57,7 +57,7 @@ Build the robot like the picture below. Connect the board to your laptop for the
 <!-- 
 ##### 2motors mode:  
  2motors mode: After connect the page, press activate toggle and play with your robot.    
- スマホでリンク先に接続した後、画面のアクティブに☑をいれ、2つのバーを左右にスライドさせることでモーターを操作する.
+> <sub> スマホでリンク先に接続した後、画面のアクティブに☑をいれ、2つのバーを左右にスライドさせることでモーターを操作する. </sub>
  
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/2motor.png" width="700">   -->
 
