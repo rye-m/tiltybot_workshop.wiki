@@ -78,7 +78,7 @@ Build the robot like the picture below. Connect the board to your laptop for the
 >　　　<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/screws_blaket.jpg" width="700">
 > 4. Take motor "2" and attach *just* the idler and idler cap as seen in the diagram below.    
 > <sub> 2番のモータに、下の図に示すようにアイドラーとアイドラーキャップ*だけ*を取り付けます。</sub>  
->     <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/3D.webp" width="700">      
+      
 >.    <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/screws_idler.jpg" width="700">
 >
 > 5. Take the "head" and hinge assembly and attach it in the orientation seen below. > Note the LED at the top of motor 2 should be facing you. **Make sure the wheel is in the same position!! Please don't rotate them!!**.   
