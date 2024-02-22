@@ -19,7 +19,7 @@ D) [Consider what the robot looks like](#part-d-consider-what-the-robot-looks-li
 
 E) [Record the interaction](#part-e-record)
 
-## Part A. Plan 
+## Part A. Plan/ブレインストーミング 
 
 To stage an interaction with your interactive device, think about:
 
@@ -35,7 +35,7 @@ _Goals:_ What are the goals of each player? (e.g., jumping to a tree, opening th
 
 \*\***Describe your setting, players, activity and goals.**\*\*
 
-## Part B. Act out the Interaction
+## Part B. Act out the Interaction/ロボットを使わないで演じる
 
 Try physically acting out the interaction you planned. For now, you can just pretend the device is doing the things you’ve scripted for it. 
 
