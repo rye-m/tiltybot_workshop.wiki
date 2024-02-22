@@ -128,8 +128,8 @@ If you successfully to connect your phone to Tiny PICO, you will see the control
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/2motermodeZero.png" width="500"> 
 
 Enjoy messing around with the motors.  
-PLEASE MAKE SURE THAT BOTH MOTORS' POSITION SHOULD BE 0 BEFORE YOU UNPLUG THEM!! You don't have to do this every time, but it will be helpful for later.
-他のモードに切り替えるためにモーターを外す際は、両方のモーターのポジションが０であることを確認する。
+PLEASE MAKE SURE THAT BOTH MOTORS' POSITION SHOULD BE 0 BEFORE YOU UNPLUG THEM!! You don't have to do this every time, but it will be helpful for later.　　
+他のモードに切り替えるためにモーターを外す際は、両方のモーターのポジションが０であることを確認する。一度モーターのポジションを設定したら、そのあと手でモーターの位置を無理に変えないようにしてください。ティルティーモードを組み立てるときに、モーターのポジションは０である必要があります。
 <br>
 <br>
 
@@ -159,14 +159,16 @@ Hit the "record" button and start recording. when it's recording, the number on 
 "record"ボタンを押し録音を開始する。録音中は画面に表示されるタイマーで、録音時間を確認することができる。録音を終了するには、"Stop"ボタンを押す。  
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_8799.PNG" width="300">   
 
-2-3. Save recording  
+2-3. Save recording  録音した音を保存する
 After you hit the "Stop" button, the pop-up will appears. You need to name the recording, and hit the "OK" button to save the data.  
 "Stop"ボタンを押した後"\'名前をつけて保存'のポップアップが出るので、任意の名前を入力した後に"OK"ボタンを押す.  
 img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_8801.PNG" width="300">  
 
-2-4. Play recording
+2-4. Play recording　再生
 In order to play sound, hit the play button.  
-再生ボタンを押すことで、録音した音の再生. 
+再生ボタンを押すことで、音の再生ができます. 
+
+※コントロール画面を更新してしまうと録音した音が消えてしまうので注意してください。
 
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_8800.PNG" width="300">  
 
