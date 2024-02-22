@@ -175,4 +175,4 @@ In order to play sound, hit the play button.
 <br>
 
 
-### Continue with [Hardware](https://github.com/rye-m/tiltybot_workshop/wiki/03_Hardware)
+### Continue with [Hardware](https://github.com/rye-m/tiltybot_workshop/wiki/03_Hardware_%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E3%81%AE%E7%B5%84%E7%AB%8B%E3%81%A6)
