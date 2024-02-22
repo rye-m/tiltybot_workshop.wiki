@@ -13,7 +13,7 @@ In the afternoon session we will encourage you to try building your own robot. F
 
 ### 1. Build the base robot
 Build the robot like the picture below. Connect the board to your laptop for the next step.    
-写真のようにロボットのコア部分を組み立て、USB　A－Cケーブルを使ってPCと接続する。  
+> <sub>写真のようにロボットのコア部分を組み立て、USB　A－Cケーブルを使ってPCと接続する。</sub>  
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7787.JPG" width="500"> 
 
 
