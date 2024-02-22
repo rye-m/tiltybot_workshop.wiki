@@ -18,21 +18,22 @@ E) [Record the interaction](#part-e-record)
 
 To stage an interaction with your interactive device, think about:
 > <sub>あなたのアイディアと人との関わり合い方を表現するために必要なことをチームメンバーで考えてみてください</sub>
+  
 
-_Setting/設定:_ Where is this interaction happening? (e.g., a jungle, the kitchen) When is it happening?  
+1. _Setting/設定:_ Where is this interaction happening? (e.g., a jungle, the kitchen) When is it happening?  
 > <sub>どこで起きている？（ジャングル、キッチン）いつ起こっている？</sub>
 
-_Players/プレイヤー:_ Who is involved in the interaction? Who else is there? Think through all the people who are in the setting.  
+2. _Players/プレイヤー:_ Who is involved in the interaction? Who else is there? Think through all the people who are in the setting.  
 > <sub>ユーザーがあなたのアイディアを使う体験をする際に誰が含まれる？ドライバー？ほかにはも関わる？誰がそのシナリオの中に関わるのかシチュエーションを考えてみてください。 </sub>
 
 If you reflect on the design of current day interactive devices like the Amazon Alexa, it’s clear they didn’t take into account people who had roommates, or the presence of children.  
 > <sub> 例えばアマゾンのアレクサの例でいうと、アレクサをデザインするときにルームメイトや子供が使うことを考えられていないことが使うときの体験を考えられていない例として挙げられます。    
 アレクサをデザインする際にそういったシチュエーションを考えられていなかった、テストしていなかったために子供やルームメイトが買ってに人のアマゾンアカウントを使ってものを注文するという問題が起きてしまいました。 </sub>  
 
-_Activity/アクティビティ:_ What is happening between the actors?  
+3. _Activity/アクティビティ:_ What is happening between the actors?  
 > <sub>プレイヤーの間で何が起こりますか？ </sub> 
 
-_Goals/ゴール:_ What are the goals of each player? (e.g., jumping to a tree, opening the fridge).   
+4. _Goals/ゴール:_ What are the goals of each player? (e.g., jumping to a tree, opening the fridge).   
 > <sub>各プレイヤーに対して何がゴールですか？（例：木に飛び移る、冷蔵庫を開ける　など）</sub>  
 
 \*\***Describe your setting, players, activity and goals.　/**\*\*  
