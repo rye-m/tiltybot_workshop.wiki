@@ -72,4 +72,4 @@ Think about the setting of the device: is the environment a place where the devi
 ## Part E. Record
 
 \*\***Take a video of your prototyped interaction.**\*\*
-> <sub>ここまで考えてきたシチュエーション、環境、見た目 </sub>
+> <sub>ここまで考えてきたシチュエーション、環境、見た目を想像して人がどのようにあなたの創造したロボットを使うのか動画に収めてみてください。 </sub>
