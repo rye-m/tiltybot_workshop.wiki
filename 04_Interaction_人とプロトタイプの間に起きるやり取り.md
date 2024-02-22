@@ -1,15 +1,10 @@
-# 04 Interaction/人とプロトタイプの間に起きるやり取り
+# 04 Interaction/ロボットと人間のインタラクションを見る
 
-## Deliverables are: 
-1. 3+ Storyboards
-1. 3 Sketches/photos of the robot's form
-1. Any reflections you have on the process
-1. 1+ video(s) of prototyped interactions
+## Overview　全体の流れ
 
-## Overview
-For this assignment, you are going to:
 
-A) [Plan](#part-a-plan) 
+A) [Plan](#part-a-plan)
+　　 
 
 B) [Act out the interaction](#part-b-act-out-the-interaction) 
 
