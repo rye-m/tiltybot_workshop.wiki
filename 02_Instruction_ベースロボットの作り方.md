@@ -69,8 +69,6 @@ Ant icon -> Platform -> Build Filesystem Image
 
 ![](https://github.com/rye-m/tiltybot_workshop/blob/main/img/BuidFilesystemImage.png)
 
-![image](https://github.com/rye-m/tiltybot_workshop/assets/112519146/2159777f-b5fb-4be2-8d79-6e6c307fda3d)
-![image](https://github.com/rye-m/tiltybot_workshop/assets/112519146/cc31db73-ecd5-4de3-bfa7-aa9b636d6588)
 > <sub>2つ目のコードは、ブラウザ用のコードです。HTMLやJavaScript、CSSを使ったブラウザ上で動くツールを構築しています。このファイルは、一度アップロードすれば、コードを修正しない限り再アップロードする必要なありません。「蟻アイコン（※２大きいほう）」→　「Platform」→「Build Filesystem Image」でFilesystem imageをビルドしてください。</sub>
 
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/SerialMonitor.png" width="200">
