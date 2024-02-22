@@ -35,7 +35,7 @@ _Goals:_ What are the goals of each player? (e.g., jumping to a tree, opening th
 
 \*\***Describe your setting, players, activity and goals.**\*\*
 
-## Part B. Act out the Interaction/ロボットを使わないで演じる
+## Part B. Act out the Interaction without robots/ロボットを使わないで”やりとり”を演じる
 
 Try physically acting out the interaction you planned. For now, you can just pretend the device is doing the things you’ve scripted for it. 
 
