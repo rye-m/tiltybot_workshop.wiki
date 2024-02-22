@@ -48,7 +48,7 @@ Take a little time to set up the robot that allows for someone to remotely contr
 
 ## Part D. Consider what the robot looks like
 
-Only now should you start worrying about what the device should look like. Develop three "costumes" so that you can use your phone as this device.
+Only now should you start worrying about what the device should look like. Develop three "costumes" so that you can use cameras as this device.
 
 Think about the setting of the device: is the environment a place where the device could overheat? Is water a danger? Does it need to have bright colors in an emergency setting?
 
