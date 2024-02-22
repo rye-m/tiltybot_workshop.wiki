@@ -17,7 +17,7 @@ E) [Record the interaction](#part-e-record)
 ## Part A. Plan/ブレインストーミング 
 
 To stage an interaction with your interactive device, think about:
-> <sub>あなたのアイディアと人との関わり合い方を表現するために必要なことをチームメンバーで考えてみてください</sub>
+> <sub>あなたのアイディアと人との関わり合い方を表現するために必要な下記の４つの要素をチームメンバーで考えてみてください</sub>
   
 
 1. _Setting/設定:_ Where is this interaction happening? (e.g., a jungle, the kitchen) When is it happening?  
