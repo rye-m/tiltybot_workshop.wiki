@@ -125,8 +125,7 @@ If you successfully to connect your phone to Tiny PICO, you will see the control
 もしスマートフォンとロボットの接続がうまくいっていた場合は、スマートフォン上の円を触るとVisual Studio CodeのTerminal画面に数値が表示される。スマートフォンをコントロールして、その数値が変わることが確認できれば接続が成功している。
 
 <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7806.PNG" width="300"> 
-
-<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/connectionestablished.png" width="700"> 
+<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/2motermodeZero.png" width="500"> 
 
 Enjoy messing around with the motors.  
 PLEASE MAKE SURE THAT BOTH MOTORS' POSITION SHOULD BE 0 BEFORE YOU UNPLUG THEM!! You don't have to do this every time, but it will be helpful for later.
