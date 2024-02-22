@@ -15,7 +15,7 @@ B) [Act out the interaction](#part-b-act-out-the-interaction)
 
 C) [Wizard the device](#part-c-wizard-the-device) 
 
-D) [Consider the robot's form](#part-d-consider-the-robots-form)
+D) [Consider what the robot looks like](#part-d-consider-what-the-robot-looks-like)
 
 E) [Record the interaction](#part-e-record)
 
@@ -35,10 +35,6 @@ _Goals:_ What are the goals of each player? (e.g., jumping to a tree, opening th
 
 \*\***Describe your setting, players, activity and goals.**\*\*
 
-Storyboards are a tool for visually exploring a users interaction with a device. They are a fast and cheap method to understand user flow, and iterate on a design before attempting to build on it. Take some time to read through this explanation of [storyboarding in UX design](https://www.smashingmagazine.com/2017/10/storyboarding-ux-design/). Sketch three or more storyboards of the interactions you are planning. **It does not need to be perfect**, but must get across the behavior of the interactive device and the other characters in the scene. 
-
-\*\***Create your storyboards**\*\*
-
 ## Part B. Act out the Interaction
 
 Try physically acting out the interaction you planned. For now, you can just pretend the device is doing the things you’ve scripted for it. 
@@ -47,11 +43,10 @@ Try physically acting out the interaction you planned. For now, you can just pre
 
 \*\***Are there new ideas that occur to you or your collaborators that come up from the acting?**\*\*
 
+## Part C. Control the device
+Take a little time to set up the robot that allows for someone to remotely control the device while someone acts with it. 
 
-## Part C. Wizard the device
-Take a little time to set up the wizarding set-up that allows for someone to remotely control the device while someone acts with it. 
-
-## Part D. Consider the robot's form
+## Part D. Consider what the robot looks like
 
 Only now should you start worrying about what the device should look like. Develop three "costumes" so that you can use your phone as this device.
 
