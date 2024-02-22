@@ -18,25 +18,25 @@ E) [Record the interaction](#part-e-record)
 
 To stage an interaction with your interactive device, think about　(あなたのアイディアと人との関わり合い方を表現するために必要なことをチームメンバーで考えてみてください):
 
-_Setting/設定:_ Where is this interaction happening? (e.g., a jungle, the kitchen) When is it happening?
+_Setting/設定:_ Where is this interaction happening? (e.g., a jungle, the kitchen) When is it happening?  
 　　　　　　　　　どこで起きている？（ジャングル、キッチン）いつ起こっている？
 
-_Players/プレイヤー:_ Who is involved in the interaction? Who else is there? Think through all the people who are in the setting.
+_Players/プレイヤー:_ Who is involved in the interaction? Who else is there? Think through all the people who are in the setting.  
 　　　　　　　　　　　　ユーザーがあなたのアイディアを使う体験をする際に誰が含まれる？ドライバー？ほかにはも関わる？誰がそのシナリオの中に関わるのかシチュエーションを考えてみてください。
 
 If you reflect on the design of current day interactive devices like the Amazon Alexa, it’s clear they didn’t take into account people who had roommates, or the presence of children.  
-例えばアマゾンのアレクサの例でいうと、アレクサをデザインするときにルームメイトや子供が使うことを考えられていないことが使うときの体験を考えられていない例として挙げられます。  
-アレクサをデザインする際にそういったシチュエーションを考えられていなかった、テストしていなかったために子供やルームメイトが買ってに人のアマゾンアカウントを使ってものを注文するという問題が起きてしまいました。
+例えばアマゾンのアレクサの例でいうと、アレクサをデザインするときにルームメイトや子供が使うことを考えられていないことが使うときの体験を考えられていない例として挙げられます。    
+アレクサをデザインする際にそういったシチュエーションを考えられていなかった、テストしていなかったために子供やルームメイトが買ってに人のアマゾンアカウントを使ってものを注文するという問題が起きてしまいました。  
 
-_Activity/アクティビティ:_ What is happening between the actors?
-　　　　　　　　　　　　　　プレイヤーの間で何が起こりますか？
+_Activity/アクティビティ:_ What is happening between the actors?  
+　　　　　　　　　　　　　　プレイヤーの間で何が起こりますか？  
 
-_Goals/ゴール:_ What are the goals of each player? (e.g., jumping to a tree, opening the fridge). 
-　　　　　　　　各プレイヤーに対して何がゴールですか？（例：木に飛び移る、冷蔵庫を開ける　など）
+_Goals/ゴール:_ What are the goals of each player? (e.g., jumping to a tree, opening the fridge).   
+　　　　　　　　各プレイヤーに対して何がゴールですか？（例：木に飛び移る、冷蔵庫を開ける　など）  
 
-\*\***Describe your setting, players, activity and goals.　/**\*\*
+\*\***Describe your setting, players, activity and goals.　/**\*\*  
 
-## Part B. Act out the Interaction without robots/ロボットを使わないで”やりとり”を演じる
+## Part B. Act out the Interaction without robots/ロボットを使わないで”やりとり”を演じる  
 
 Try physically acting out the interaction you planned. For now, you can just pretend the device is doing the things you’ve scripted for it. 
 
