@@ -69,21 +69,21 @@ Build the robot like the picture below. Connect the board to your laptop for the
 >
 > 2. After you connect to the page, set both motor positions to 0. The motors need to be in this position to correctly assemble the robot.  
 > <sub> 初期設定：Webページに接続した後、両方のモーター位置を 0 に設定します。ティルティロボットを正しく組み立てるには、一度２モーターモードにしてモーターが０の位置に直しておく必要があります。ドライブモードを試す場合は不要です。</sub>   
->     <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/MoterZeroScreenshot.png" width="700">  
->     <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/2motermodeZero.png" width="700">  
+>     <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/MoterZeroScreenshot.png" width="500">  
+>     <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/2motermodeZero.png" width="500">  
 >
 > 3. Attach the robot "head" as depicted in the image below. It should be "looking" forward while still in the 0 position. You screw up through the hinge bracket into the small holes on the motor front. ** Make sure you use motor "1" **  
 > <sub> 以下の図に示すように、ロボットの「ヘッド」を"1番"のモーターに取り付けます。0 の位置にある間は前方を「向いている」はずです。短い方のネジを用いて、ヒンジブラケットをモータ前面に固定します。</sub>  
->     <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7811.JPG" width="700">   
+>　　　<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7811.JPG" width="700">   
 >　　　<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/screws_blaket.jpg" width="700">
 > 4. Take motor "2" and attach *just* the idler and idler cap as seen in the diagram below.    
 > <sub> 2番のモータに、下の図に示すようにアイドラーとアイドラーキャップ*だけ*を取り付けます。</sub>  
       
->.    <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/screws_idler.jpg" width="700">
+>　　　<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/screws_idler.jpg" width="700">
 >
 > 5. Take the "head" and hinge assembly and attach it in the orientation seen below. > Note the LED at the top of motor 2 should be facing you. **Make sure the wheel is in the same position!! Please don't rotate them!!**.   
 > <sub> 「ヘッド」とヒンジアセンブリを取り出し、以下に示す方向に取り付けます。 > モーター 2 の上部にある LED が手前を向いていることに注意してください。 **ホイールが同じ位置にあることを確認してください。回転させないでください!!**。 </sub>  
->     <img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7789.jpg" width="400">     
+>　　　<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/IMG_7789.jpg" width="400">     
 >　　　<img src="https://github.com/rye-m/tiltybot_workshop/blob/main/img/screws_blaket.jpg" width="700">
 >
 > 6. Make sure you upload the tilty mode code to the robot by editing `platformio.ini`. Add a comment (;) in front of `;+<2motor.cpp>` and uncommenting `+<tilty.cpp>`. Upload the new firmware by pressing the small arrow button on the bottom of the screen.  
