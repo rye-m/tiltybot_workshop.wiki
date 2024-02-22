@@ -2,11 +2,11 @@
 
 This base-robot has 3 different control modes(ロボットの基本的な動き):   
 - drive mode: This lets you build a small driving mobile robot  
-　<sub>ドライブモード：このモードでは、車輪を使って動き回るロボットを作れます</sub>  
+>　<sub>ドライブモード：このモードでは、車輪を使って動き回るロボットを作れます</sub>  
 - tilty mode: This lets you build a simple dashboard robot we designed that can turn and look around  
-　<sub>傾きモード：このモードでは、顔を傾けられるロボットを作れます（傾く機能を必ずしも顔の動きとして使う必要はないです）</sub>  
+>　<sub>傾きモード：このモードでは、顔を傾けられるロボットを作れます（傾く機能を必ずしも顔の動きとして使う必要はないです）</sub>  
 - 2motor mode: This lets you control each motor's position from 0-360°. It can be helpful for designing your own robot.  
-　<sub>２モーターモード：このモードでは、２つのモーターが０－３６０°動かせます。  </sub>
+>　<sub>２モーターモード：このモードでは、２つのモーターが０－３６０°動かせます。  </sub>
 
 In this instruction, you need to upload the app you build beforehand to TinyPICO.    
 After that, you can build a base-robot using the kits.  
