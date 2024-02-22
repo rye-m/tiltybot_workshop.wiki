@@ -67,7 +67,6 @@ Your robot will host a local web server and a wifi network (*without internet*).
 The second kind of code is the browser client code. This is the HTML, JavaScript, and CSS that runs on the browser on your phone. It is stored in the `data` folder. We need to upload it to the TinyPico in flash memory that is separate from the rest of the firmware. First we need to build it:  
 Ant icon -> Platform -> Build Filesystem Image  
 
-![](https://github.com/rye-m/tiltybot_workshop/blob/main/img/BuidFilesystemImage.png)
 
 > <sub>2つ目のコードは、ブラウザ用のコードです。HTMLやJavaScript、CSSを使ったブラウザ上で動くツールを構築しています。このファイルは、一度アップロードすれば、コードを修正しない限り再アップロードする必要なありません。「蟻アイコン（※２大きいほう）」→　「Platform」→「Build Filesystem Image」でFilesystem imageをビルドしてください。</sub>
 
