@@ -49,11 +49,8 @@ Try physically acting out the interaction you planned. For now, you can just pre
 > <sub>演じてみて何かチームメンバー内で新しいアイディアや発見はありましたか？
 
 
-## Part C. Control the device/ロボットをコントロールすることを練習してみましょう
-Take a little time to set up the robot that allows for someone to remotely control the device while someone acts with it. 
-> <sub>シチュエーション、シナリオの中でのロボットの動きが決まったらその動き通りにロボットを動かせるようにコントローラーを使って練習してみましょう。<sub>
 
-## Part D. Consider what the robot looks like
+## Part C. Consider what the robot looks like
 > <sub>それでは次は実際のロボットがどのような見た目になるのか考えてみましょう</sub>
 
 Only now should you start worrying about what the device should look like. 
@@ -68,6 +65,13 @@ Think about the setting of the device: is the environment a place where the devi
 \*\***What concerns or opportunities are influencing the way you've designed the device to look?**\*\*
 > <sub>見た目のデザインで考慮しなければならない点や、ロボットに影響を与えることが考えられる要因はありますか？ </sub>  
 
+\*\***考えた見た目をテーブルにある材料を使って作ってみましょう！**\*\*
+
+
+
+## Part D. Control the device/ロボットをコントロールすることを練習してみましょう
+Take a little time to set up the robot that allows for someone to remotely control the device while someone acts with it. 
+> <sub>シチュエーション、シナリオの中でのロボットの動きが決まったらその動き通りにロボットを動かせるようにコントローラーを使って練習してみましょう。<sub>
 
 ## Part E. Record
 
